@@ -1,0 +1,260 @@
+{
+  "date": "2026-11-29",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "reel",
+      "engine": "hype",
+      "time": "12:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Side hustle Reel në formën Fiverr: aftësia Canva + Fiverr + çmime reale (një shitëse nga SHBA: 5 postime për 10 $, 50 vlerësime, me lidhje shablloni Canva) + lëvizja e zgjuar: mos konkurro me çmim, shit shabllon të ndryshueshëm për një nishë (jo menu: u përdor më 15 nëntor). Canva falas mjafton (Pro 110 €/vit). Shikuesi merr: 3 hapat dhe shembujt e sotëm.",
+      "source_item": "https://www.fiverr.com/saracarrera/design-editable-canva-templates-for-instagram-social-media-posts",
+      "sources": [
+        "https://www.fiverr.com/saracarrera/design-editable-canva-templates-for-instagram-social-media-posts",
+        "https://help.fiverr.com/hc/en-us/articles/360010530058-Withdrawing-your-earnings-managing-payout-methods",
+        "https://piktochart.com/blog/canva-pricing-2026-costs-raised/"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Di Canva?",
+          "big": "10 $",
+          "sub": "5 postime në Fiverr",
+          "figure": "laptop",
+          "at": "shitet",
+          "text": "Di Canva dhe të dielën e ke të lirë: në Fiverr kjo shitet!"
+        },
+        {
+          "type": "count",
+          "kicker": "Një shitëse në Fiverr",
+          "value": 50,
+          "label": "vlerësime: 5 postime për 10 $",
+          "at": "50",
+          "text": "Një shitëse bën pesë postime për 10 dollarë, dhe ka mbi 50 vlerësime.",
+          "say": "Një shitëse bën pesë postime për dhjetë dollarë, dhe ka mbi pesëdhjetë vlerësime."
+        },
+        {
+          "type": "chat",
+          "kicker": "Por kujdes:",
+          "reply": "2 $ për postim",
+          "alarm": true,
+          "at": "dy",
+          "text": "Kjo del dy dollarë për postim: mos konkurro me çmim!"
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Postime",
+            "sub": "i bën ti çdo herë",
+            "figure": "laptop"
+          },
+          "right": {
+            "label": "Shabllon",
+            "sub": "klienti e ndryshon vetë",
+            "figure": "trophy"
+          },
+          "at": "shabllon",
+          "text": "Shit shabllon: klienti e ndryshon vetë në Canva, ti s'e bën dy herë."
+        },
+        {
+          "type": "list",
+          "title": "3 hapat:",
+          "items": [
+            "Canva falas",
+            "Tre shembuj",
+            "Një nishë"
+          ],
+          "text": "Canva falas mjafton, bëj tre shembuj, zgjidh një nishë, për shembull palestrat."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Bëj 3 postime",
+          "at": "postime",
+          "figure": "laptop",
+          "text": "Sot bëj tre postime shembull për një biznes që e njeh!"
+        }
+      ],
+      "caption": "Kontrolluar më 29 nëntor 2026 te faqja e një shërbimi në Fiverr: 5 dizajne me Canva për Instagram/Facebook për 10 dollarë, me lidhjen e shabllonit që klienti ta ndryshojë vetë; 51 vlerësime, nota 5,0. Fiverr mban 20%.\n\nCanva falas mjafton për të nisur: Canva Pro s'të duhet për shembujt e parë.\n\nKjo s'është premtim fitimi: janë çmimet që paguajnë klientët për një punë.\n\nDërgoja shoqes që bën gjithçka me Canva.\n\n#suksesishqip #sidehustle #canva #fiverr"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "espresso cup on cafe table morning",
+      "note": "Para me numër, kontrarian: 'faktori kafe'. Burimet: David Bach (kafja si metaforë) dhe kritika te Marketplace (kostot e mëdha janë qiraja, transporti, borxhet); kafe + ujë 220–240 lekë (Monitor, shkurt 2026); qira periferi Tiranë 400–500 € (qershor 2026). Llogaritje jona: 230 × 30 = 6.900; 400 € × 90 = 36.000. Shikuesi merr: shiko 3 shpenzimet më të mëdha para kafesë.",
+      "source_item": "https://www.marketplace.org/2014/10/10/get-rich-giving-lattes-not-so-fast/",
+      "sources": [
+        "https://www.bethkobliner.com/personal_finance/lattes-expenses-rich-bach/",
+        "https://www.marketplace.org/2014/10/10/get-rich-giving-lattes-not-so-fast/",
+        "https://shqiptarja.com/lajm/baret-po-spekulojne-me-ujin-e-shesin-njesoj-ose-me-shtrenjte-se-kafeja-rritja-me-30",
+        "https://www.balkanweb.com/qiraja-mesatare-arrin-721-euro-ne-muaj-ne-tirane-strehimi-merr-deri-77-te-pages-ja-zonat-me-te-shtrenjta/",
+        "https://www.balkanweb.com/renie-historike-e-euros-monedha-europiane-zbret-nen-90-leke-per-here-te-pare/"
+      ],
+      "slides": [
+        {
+          "text": "Të thonë: \"Lëre kafenë dhe do kursesh.\"\n\nKafe me ujë çdo ditë: rreth 6.900 lekë në muaj. Një qira 400 euro: rreth 36.000.\n\nPara se të heqësh kafenë, shiko 3 shpenzimet më të mëdha të muajit: aty fshihen paratë."
+        }
+      ],
+      "caption": "Kafe me ujë në bar: 220–240 lekë (Monitor, shkurt 2026). Qira 1+1 në periferi të Tiranës: 400–500 euro (qershor 2026). Euroja: rreth 90 lekë. Llogaritjet janë tonat.\n\nEdhe David Bach, që e bëri të famshme \"kafen\", thotë se kafja është vetëm metaforë për shpenzimet e panevojshme; kritikët e tij kujtojnë se shuma të mëdha janë qiraja, transporti dhe borxhet.\n\nHapi i parë: rendit 3 shpenzimet më të mëdha të nëntorit.\n\nDërgoja atij që të numëron kafetë.\n\n#suksesishqip #kursime #kafe #buxheti"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Rroga e shikuesit jashtë (900 € në Itali) dhe paratë për në shtëpi. Burimet: Banka Botërore, kostoja mesatare Itali → Shqipëri 6,3% për 345 € (gusht 2025, para SEPA); Shqipëria në SEPA nga 7 tetor 2025, marrja e një transferte në euro maksimumi 3 € (Delegacioni i BE-së). Llogaritje jona: 300 × 6,3% ≈ 19 € në muaj, ≈ 227 € në vit. Shikuesi merr: IBAN-in e prindërve dhe transfertën SEPA.",
+      "source_item": "https://remittanceprices.worldbank.org/corridor/IT/AL",
+      "sources": [
+        "https://remittanceprices.worldbank.org/corridor/IT/AL",
+        "https://www.eeas.europa.eu/delegations/albania/shqip%C3%ABria-i-bashkohet-sepa-s-d%C3%ABrgimi-i-parave-n%C3%AB-shqip%C3%ABri-dhe-nga-shqip%C3%ABria-sapo-u-b%C3%AB-m%C3%AB-i-lir%C3%AB-dhe_sq",
+        "https://www.intesasanpaolobank.al/document/documents/ISPALBANIA/RETAIL/1.4.04.004---Individual_Terms_Conditions_ALB_-Shtator-2026.pdf",
+        "https://www.eeas.europa.eu/delegations/albania/albania-joins-sepa-sending-money-and-albania-just-got-cheaper-and-faster_en"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Rroga në Itali",
+          "big": "900 €",
+          "sub": "300 € në muaj për në shtëpi",
+          "figure": "money",
+          "at": "300",
+          "text": "Rroga 900 euro në Itali, dhe çdo muaj u dërgon 300 në shtëpi?",
+          "say": "Rroga nëntëqind euro në Itali, dhe çdo muaj u dërgon treqind në shtëpi?"
+        },
+        {
+          "type": "count",
+          "kicker": "Kostoja mesatare 6,3%",
+          "value": 19,
+          "suffix": " €",
+          "label": "çdo muaj, në tarifa",
+          "at": "19",
+          "text": "Me një kosto mesatare prej 6,3%, rreth 19 euro ikin çdo muaj!",
+          "say": "Me një kosto mesatare prej gjashtë pikë tre për qind, rreth nëntëmbëdhjetë euro ikin çdo muaj!"
+        },
+        {
+          "type": "icons",
+          "kicker": "Në një vit",
+          "title": "≈ 227 €",
+          "icon": "coin",
+          "n": 12,
+          "label": "12 dërgesa",
+          "at": "227",
+          "text": "Në një vit, janë rreth 227 euro vetëm tarifa.",
+          "say": "Në një vit, janë rreth dyqind e njëzet e shtatë euro vetëm tarifa."
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Agjenci",
+            "sub": "≈ 6,3%",
+            "figure": "store"
+          },
+          "right": {
+            "label": "SEPA",
+            "sub": "deri 3 € për ta marrë",
+            "figure": "house"
+          },
+          "at": "SEPA",
+          "text": "Me transfertë SEPA, banka në Shqipëri s'merr më shumë se 3 euro.",
+          "say": "Me transfertë SEPA, banka në Shqipëri s'merr më shumë se tre euro."
+        },
+        {
+          "type": "list",
+          "title": "Si e bën:",
+          "items": [
+            "Merr IBAN-in",
+            "Shiko tarifën",
+            "Dërgo një herë"
+          ],
+          "text": "Merr IBAN-in e prindërve, shiko tarifën e bankës tënde, dërgo një herë në muaj."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Kërko IBAN-in",
+          "at": "kërkoju",
+          "figure": "smartphone",
+          "text": "Sot kërkoju prindërve IBAN-in e llogarisë në euro!"
+        }
+      ],
+      "caption": "Banka Botërore (gusht 2025, para SEPA): dërgimi i rreth 345 eurove nga Italia në Shqipëri kushtonte mesatarisht 6,3%; me bankat italiane deri 26–51 euro. Shqipëria hyri në SEPA më 7 tetor 2025: sipas Delegacionit të BE-së, marrja e një transferte në euro kushton jo më shumë se 3 euro (disa banka, si Intesa Sanpaolo, s'marrin asgjë). Tarifën e bankës tënde në Itali kontrolloje vetë.\n\nShembulli me 900 dhe 300 euro është yni.\n\nDërgoja kushëririt në Itali.\n\n#suksesishqip #emigrantet #sepa #euro"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Zëvendësim (29 nëntor, sipas rishikimit të 28 nëntorit): Reel-i i papublikuar i 27 nëntorit për afatin e njoftimit, në vend të abonimeve (shpenzime). Situatë e shpeshtë: ndërrimi i punës. Kodi i Punës neni 143 (afati i njoftimit sipas viteve), 142 (prova: 5 ditë), 143(5) (20 orë në javë të paguara për të kërkuar punë kur të largon firma). Shikuesi merr: afatin e tij dhe çfarë shkruan në letrën e dorëheqjes.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Gjete punë më të mirë?",
+          "big": "1 muaj",
+          "sub": "njoftim, nga 6 muaj deri 2 vjet punë",
+          "figure": "people",
+          "stamp": "NJOFTIM",
+          "at": "njoftuar",
+          "text": "Gjete punë më të mirë dhe do ikësh nesër, pa e njoftuar shefin?"
+        },
+        {
+          "type": "list",
+          "title": "Afati i njoftimit:",
+          "items": [
+            "2 javë",
+            "1 muaj",
+            "3 muaj"
+          ],
+          "text": "Deri 6 muaj punë, 2 javë; deri 2 vjet, 1 muaj; mbi 5 vjet, 3 muaj.",
+          "say": "Deri gjashtë muaj punë, dy javë; deri dy vjet, një muaj; mbi pesë vjet, tre muaj."
+        },
+        {
+          "type": "chat",
+          "kicker": "Gjatë provës:",
+          "reply": "5 ditë njoftim",
+          "at": "5",
+          "text": "Gjatë 3 muajve të provës, mjaftojnë 5 ditë njoftim.",
+          "say": "Gjatë tre muajve të provës, mjaftojnë pesë ditë njoftim."
+        },
+        {
+          "type": "count",
+          "kicker": "Nëse të largon firma",
+          "value": 20,
+          "suffix": " orë",
+          "label": "në javë, të paguara, për të kërkuar punë",
+          "at": "20",
+          "text": "Dhe nëse të largon firma, ke 20 orë në javë të paguara për të kërkuar punë!",
+          "say": "Dhe nëse të largon firma, ke njëzet orë në javë të paguara për të kërkuar punë!"
+        },
+        {
+          "type": "list",
+          "title": "Në letër shkruaj:",
+          "items": [
+            "Data e sotme",
+            "Dita e fundit",
+            "Firma"
+          ],
+          "text": "Data e sotme, dita e fundit e punës, firma: kaq mjafton në letër."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Numëro muajt",
+          "at": "numëro",
+          "figure": "clock",
+          "text": "Sot numëro sa muaj ke në punë: ky është afati yt!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 143, afati i njoftimit pas periudhës së provës:\n• deri 6 muaj punë: 2 javë\n• 6 muaj deri 2 vjet: 1 muaj\n• 2 deri 5 vjet: 2 muaj\n• mbi 5 vjet: 3 muaj\nNeni 142: gjatë 3 muajve të provës, njoftimi është të paktën 5 ditë.\nNeni 143, pika 5: kur të njofton punëdhënësi, ke të paktën 20 orë në javë të paguara për të kërkuar punë.\n\nRuaje dhe dërgoja shokut që po mendon të ikë nga puna.\n\n#suksesishqip #puna #ligji #dorëheqja"
+    }
+  ]
+}
