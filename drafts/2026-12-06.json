@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-06",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "reel",
+      "engine": "hype",
+      "time": "12:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Side hustle Reel në formën Fiverr: aftësi që e kanë shumë shqiptarë (italishtja) + platformë reale + çmime reale + lëvizja e zgjuar. Burimet: italki, faqja e mësuesve të italishtes (29 nëntor 2026: 843 mësues; mësimet provë 5–73 $ në faqen e parë); komisioni i italki: 0% për mësimin provë, 21% për mësim të vetëm, 15% për paketa 15–20 mësimesh; Preply: 100% e mësimit provë me studentë të rinj. Pagesat e italki me Payoneer (minimumi 30 $, banka e javës 23 nëntor). Rrezik: italki mund të mos pranojë çdo aplikim; e themi në caption. Shikuesi merr: 3 hapat dhe ku të nisë. Dërgohet: shoqes që flet italisht.",
+      "source_item": "https://support.italki.com/hc/en-us/articles/206352068",
+      "sources": [
+        "https://italki.com/en/teachers/italian",
+        "https://support.italki.com/hc/en-us/articles/206352068",
+        "https://help.preply.com/en/articles/4171383-preply-commission-model"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Di italisht?",
+          "big": "0%",
+          "sub": "komisioni te mësimi provë në italki",
+          "figure": "laptop",
+          "at": "asnjë",
+          "text": "Di italisht dhe mbrëmjet i ke të lira: te italki, mësimi provë s'ka asnjë komision!"
+        },
+        {
+          "type": "count",
+          "kicker": "Te italki sot",
+          "value": 843,
+          "label": "mësues italishteje",
+          "at": "843",
+          "text": "Te italki sot ka 843 mësues italishteje.",
+          "say": "Te italki sot ka tetëqind e dyzet e tre mësues italishteje."
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Preply",
+            "sub": "merr krejt provën",
+            "figure": "chart_down"
+          },
+          "right": {
+            "label": "italki",
+            "sub": "0% te prova",
+            "figure": "trophy"
+          },
+          "at": "italki",
+          "text": "Preply e merr krejt mësimin provë, ndërsa italki s'merr asgjë."
+        },
+        {
+          "type": "chat",
+          "kicker": "Pastaj:",
+          "reply": "21% → 15%",
+          "at": "paketat",
+          "text": "Për një mësim merr 21%, për paketat me 15 apo 20 mësime vetëm 15%.",
+          "say": "Për një mësim merr njëzet e një për qind, për paketat me pesëmbëdhjetë apo njëzet mësime vetëm pesëmbëdhjetë."
+        },
+        {
+          "type": "list",
+          "title": "3 hapat:",
+          "items": [
+            "Bëj profilin",
+            "Xhiro videon",
+            "Vendos provën"
+          ],
+          "text": "Bëj profilin, xhiro një video të shkurtër, vendos provën me çmim të ulët."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Shiko 5 profile",
+          "at": "shiko",
+          "figure": "laptop",
+          "text": "Sot shiko pesë mësues italishteje te italki dhe shëno çmimet e provës!"
+        }
+      ],
+      "caption": "Kontrolluar më 29 nëntor 2026: italki ka 843 mësues italishteje; mësimet provë në faqen e parë kushtojnë 5–73 dollarë. Komisioni i italki: 0% për mësimin provë, 21% për një mësim, 15% për paketat me 15–20 mësime. Preply, për krahasim, e mban krejt mësimin provë me çdo student të ri.\n\nitalki mund të mos e pranojë çdo aplikim. Pagesa vjen me Payoneer.\n\nKjo s'është premtim fitimi: janë çmimet që paguajnë studentët.\n\nDërgoja shoqes që flet italisht si italiane.\n\n#suksesishqip #sidehustle #italisht #italki"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "office meeting room with empty chairs around table",
+      "note": "Punë/situatë: 'njerëzit ikin nga shefi, jo nga puna' (temë e trendit të javës, 'People Don't Quit Jobs. They Quit Bosses', 130 mijë shikime). Burimi: Gallup (Beck & Harter): menaxherët shpjegojnë të paktën 70% të dallimit në angazhimin e punonjësve mes njësive. Shikuesi merr: pyetjen për intervistën e radhës. Dërgohet: shokut që ndërroi 3 punë brenda vitit. Hook-u u rishkrua në rishikimin e javës: tani ka numrin e shikuesit (10.000 lekë më shumë) dhe dhimbjen (shefi).",
+      "source_item": "https://news.gallup.com/businessjournal/182792/managers-account-variance-employee-engagement.aspx",
+      "sources": [
+        "https://news.gallup.com/businessjournal/182792/managers-account-variance-employee-engagement.aspx"
+      ],
+      "slides": [
+        {
+          "text": "Ndërrove punë për 10.000 lekë më shumë, dhe pas 3 muajsh s'e duron dot shefin?\n\nGallup: shefi shpjegon të paktën 70% të dallimit në atë sa i përfshirë ndihen punonjësit.\n\nNë intervistën e radhës pyet: \"Kush do jetë shefi im, dhe a mund ta takoj?\""
+        }
+      ],
+      "caption": "Gallup (studimi i Beck & Harter): menaxherët shpjegojnë të paktën 70% të ndryshimeve në angazhimin e punonjësve nga një ekip në tjetrin.\n\nNë intervistë ke të drejtë të bësh pyetje. Kjo është ndër më të dobishmet.\n\nDërgoja shokut që ndërroi tri punë këtë vit.\n\n#suksesishqip #puna #shefi #intervista"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Postimi i vetëm i javës për shpenzimet (kufiri 1/javë), i lidhur me rrogën në kopertinë. Burimet: Ramit Sethi, episodi 288 'I work 72 hours a week. Why are we still broke?' (24 nëntor 2026): një infermiere me deri 72 orë në javë, shpenzimet fikse 107% e pagës neto, 'orët shtesë s'e zgjidhin'; Conscious Spending Plan: shpenzimet fikse 50–60% e pagës neto. Shembulli 60.000 / 42.000 = 70% është yni. Shikuesi merr: raportin dhe pragun 60%. Dërgohet: shokut që merr orë shtesë dhe prapë s'i del.",
+      "source_item": "https://www.iwillteachyoutoberich.com/288-i-work-72-hours-a-week-why-are-we-still-broke/",
+      "sources": [
+        "https://www.iwillteachyoutoberich.com/288-i-work-72-hours-a-week-why-are-we-still-broke/",
+        "https://www.iwillteachyoutoberich.com/conscious-spending-basics/"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Qira + fatura + këste",
+          "big": "60.000 lekë",
+          "sub": "42.000 ikin para se të hash",
+          "figure": "house",
+          "at": "ikin",
+          "text": "Rroga 60.000 në dorë dhe 42.000 ikin te qiraja, faturat dhe këstet?",
+          "say": "Rroga gjashtëdhjetë mijë në dorë dhe dyzet e dy mijë ikin te qiraja, faturat dhe këstet?"
+        },
+        {
+          "type": "count",
+          "kicker": "Shpenzimet fikse",
+          "value": 70,
+          "suffix": "%",
+          "label": "e rrogës",
+          "at": "70%",
+          "text": "Kjo është 70% e rrogës, para se të blesh bukë.",
+          "say": "Kjo është shtatëdhjetë për qind e rrogës, para se të blesh bukë."
+        },
+        {
+          "type": "bars",
+          "kicker": "Ramit Sethi",
+          "left": {
+            "label": "50–60%",
+            "sub": "kufiri"
+          },
+          "right": {
+            "label": "70%",
+            "sub": "ti"
+          },
+          "at": "fikse",
+          "text": "Ramit Sethi: shpenzimet fikse jo më shumë se 50 deri 60%.",
+          "say": "Ramit Sethi: shpenzimet fikse jo më shumë se pesëdhjetë deri gjashtëdhjetë për qind."
+        },
+        {
+          "type": "chat",
+          "kicker": "Një infermiere në SHBA:",
+          "reply": "72 orë në javë",
+          "alarm": true,
+          "at": "72",
+          "text": "Një infermiere punonte 72 orë në javë, dhe prapë s'i dilte.",
+          "say": "Një infermiere punonte shtatëdhjetë e dy orë në javë, dhe prapë s'i dilte."
+        },
+        {
+          "type": "list",
+          "title": "Ul një fikse:",
+          "items": [
+            "Qiraja",
+            "Kësti",
+            "Paketa"
+          ],
+          "text": "Qiraja me dikë, kësti i makinës, paketa e telefonit: ul më të madhen."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Pjesëto fikset me rrogën",
+          "at": "pjesëto",
+          "figure": "piggy",
+          "text": "Sot pjesëto shpenzimet fikse me rrogën: mbi 60%, nis nga më e madhja!",
+          "say": "Sot pjesëto shpenzimet fikse me rrogën: mbi gjashtëdhjetë për qind, nis nga më e madhja!"
+        }
+      ],
+      "caption": "Ramit Sethi, episodi 288 (nëntor 2026): një infermiere punonte deri 72 orë në javë, por shpenzimet fikse të familjes ishin 107% e pagës neto. Përfundimi i tij: orët shtesë s'e zgjidhin, duhet ulur shpenzimi fiks.\n\nRregulli i tij: shpenzimet fikse (qira, fatura, këste, transport) 50–60% e pagës neto.\n\nShembulli me 60.000 dhe 42.000 lekë është i yni: 42.000 ÷ 60.000 = 70%.\n\nDërgoja shokut që merr çdo turn shtesë dhe prapë s'i del.\n\n#suksesishqip #buxheti #rroga #kursime"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: avansi/borxhi ndaj firmës dhe rroga e mbajtur krejt. Kodi i Punës neni 122(2) (firma mund ta kompensojë pagën me një kredi ndaj punëmarrësit, nëse nuk preket paga e paprekshme) dhe 123(1) (paga e paprekshme = sa duhet për jetesën e punëmarrësit dhe familjes), konfirmuar në dy botime. Neni 122(3) (gjobat) u përdor 24 nëntor: s'e përmendim. 'Pjesë-pjesë' është leximi ynë i rregullit; caption-i e thotë. Shikuesi merr: propozimin me shkrim. Dërgohet: kolegut që mori avans në dhjetor.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Rroga 50.000 lekë",
+          "big": "0 lekë",
+          "sub": "të mbajtën krejt rrogën për avansin?",
+          "figure": "money",
+          "stamp": "NENI 123",
+          "at": "krejt",
+          "text": "More avans nga firma, dhe këtë muaj të mbajtën krejt rrogën?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 122:",
+          "reply": "Po, por pa prekur pagën e paprekshme",
+          "at": "paprekshme",
+          "text": "Kodi i Punës, neni 122: firma mund ta zbresë borxhin, por pa prekur pagën e paprekshme.",
+          "say": "Kodi i Punës, neni njëqind e njëzet e dy: firma mund ta zbresë borxhin, por pa prekur pagën e paprekshme."
+        },
+        {
+          "type": "icons",
+          "kicker": "Neni 123",
+          "title": "Jetesa jote",
+          "icon": "person",
+          "n": 4,
+          "label": "dhe e familjes",
+          "at": "familja",
+          "text": "E paprekshme është paga që të duhet për të jetuar ti dhe familja."
+        },
+        {
+          "type": "checks",
+          "rows": [
+            {
+              "label": "Pjesë-pjesë",
+              "ok": true
+            },
+            {
+              "label": "Gjithë rroga përnjëherë",
+              "ok": false
+            }
+          ],
+          "at": "pjesë",
+          "text": "Pjesë pjesë, po; gjithë rroga përnjëherë, jo."
+        },
+        {
+          "type": "list",
+          "title": "Çfarë bën:",
+          "items": [
+            "Kërko llogarinë",
+            "Propozo këste",
+            "Firmos me shkrim"
+          ],
+          "text": "Kërko llogarinë e borxhit, propozo këste mujore, firmos marrëveshjen me shkrim."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Propozo një këst",
+          "at": "propozo",
+          "figure": "piggy",
+          "text": "Sot propozo me shkrim një këst që të lë rrogë për muajin!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 122: punëdhënësi mund ta kompensojë pagën me një detyrim që ke ndaj tij (për shembull një avans), por pa prekur pagën e paprekshme. Neni 123: e paprekshme është pjesa e pagës që të duhet për të siguruar jetesën tënde dhe të familjes.\n\nNë praktikë: borxhi kthehet pjesë-pjesë, jo duke të lënë pa rrogë. Shumën e saktë mirë është ta keni me shkrim.\n\nDërgoja kolegut që mori avans për festat.\n\n#suksesishqip #ligji #avansi #rroga"
+    }
+  ]
+}

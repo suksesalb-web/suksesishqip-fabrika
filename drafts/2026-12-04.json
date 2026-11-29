@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-04",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "reel",
+      "engine": "hype",
+      "time": "12:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Reel me prompt AI për punën e shikuesit (forma e raise-prompt 22 nëntor, i vetmi Reel 12:00 mbi 940). Burimet: OpenAI Academy 'ChatGPT for any role' (shablloni 'Write a professional email to [recipient]' me temë, ton, subjekt); Ethan Mollick 'Good enough prompting' (jepi kontekst, kërkoji ta kritikojë punën e vet, dialog jo urdhër); ChatGPT Free: biseda tekst pa limit me masa kundër abuzimit; Claude Free: limitet rinisin çdo 5 orë. Shqipja: Claude thotë se mund të bisedosh në çdo gjuhë; ChatGPT s'u verifikua, prandaj 'kontrolloje tekstin'. Shikuesi merr: promptin e gatshëm për të kërkuar një të drejtë me shkrim. Dërgohet: kolegut që ka frikë t'i shkruajë shefit.",
+      "source_item": "https://academy.openai.com/public/resources/chatgpt-for-any-role",
+      "sources": [
+        "https://academy.openai.com/public/resources/chatgpt-for-any-role",
+        "https://www.oneusefulthing.org/p/getting-started-with-ai-good-enough",
+        "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+        "https://support.claude.com/en/articles/8602283-about-free-claude-usage"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Të takon diçka nga ligji?",
+          "big": "1 email",
+          "sub": "ChatGPT ta shkruan në shqip",
+          "figure": "robot",
+          "at": "kërkosh",
+          "text": "E di që të takon diçka nga Kodi i Punës, por s'di si t'ia kërkosh shefit?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Shkruaji ChatGPT-së:",
+          "reply": "\"Shkruaj një email të sjellshëm për shefin…\"",
+          "at": "email",
+          "text": "Shkruaji ChatGPT-së: shkruaj një email të sjellshëm në shqip për shefin, ku kërkoj këtë gjë."
+        },
+        {
+          "type": "list",
+          "title": "Jepi:",
+          "items": [
+            "Çfarë kërkon",
+            "Nenin e ligjit",
+            "Datën"
+          ],
+          "text": "Jepi çfarë kërkon, nenin e ligjit dhe datën kur do përgjigjen."
+        },
+        {
+          "type": "checks",
+          "rows": [
+            {
+              "label": "Pa akuza",
+              "ok": true
+            },
+            {
+              "label": "Ton i qetë",
+              "ok": true
+            },
+            {
+              "label": "Maksimumi 5 rreshta",
+              "ok": true
+            }
+          ],
+          "at": "akuza",
+          "text": "Shto: pa akuza, ton i qetë, maksimumi pesë rreshta."
+        },
+        {
+          "type": "chat",
+          "kicker": "Pastaj pyet:",
+          "reply": "\"Si mund ta keqkuptojë shefi?\"",
+          "at": "keqkuptojë",
+          "text": "Pastaj pyet: ku mund ta keqkuptojë shefi këtë email, dhe ndreqe."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Provoje me fletëpagesën",
+          "at": "provoje",
+          "figure": "laptop",
+          "text": "Sot provoje me një kërkesë të vogël: fletëpagesën e nëntorit!"
+        }
+      ],
+      "caption": "Prompti, gati për ta kopjuar:\n\"Shkruaj një email të sjellshëm në shqip për shefin tim. Dua të kërkoj [çfarë kërkon], sipas Kodit të Punës, neni [numri]. Dua përgjigje deri më [data]. Pa akuza, ton i qetë, maksimumi 5 rreshta, me një subjekt të qartë.\"\nPastaj: \"Ku mund ta keqkuptojë shefi këtë email? Ndreqe.\"\n\nMos fut emra, numra llogarie apo të dhëna personale. ChatGPT dhe Claude kanë version falas; e kuptojnë shqipen, por lexoje tekstin para se ta dërgosh.\n\nDërgoja kolegut që ka frikë t'i shkruajë shefit.\n\n#suksesishqip #chatgpt #ai #puna"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "closed office door with empty corridor",
+      "note": "Një e drejtë e Kodit të Punës: procedura e largimit. Neni 144(1) dhe (5), konfirmuar në dy botime + Deloitte: pas provës, punëdhënësi që mendon të të largojë duhet të të njoftojë me shkrim të paktën 72 orë para një takimi dhe të flasë me ty; pa këtë, dëmshpërblim 2 muaj pagë, mbi dëmshpërblimet e tjera. Neni 146: largimi pa shkaqe të arsyeshme → deri 1 vit pagë; padia brenda 180 ditëve nga fundi i afatit të njoftimit. Shikuesi merr: çfarë të kërkojë e të ruajë. Dërgohet: shokut që e larguan me një fjalë.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf",
+        "https://www.deloitte.com/global/en/services/legal/analysis/international-employment-law-guide/international-employment-law-guide-albania.html"
+      ],
+      "slides": [
+        {
+          "text": "Të thirrën në zyrë dhe të thanë: \"Nga nesër mos eja\"?\n\nKodi i Punës (neni 144): pas provës, firma të fton me shkrim të paktën 72 orë para takimit. Ndryshe: 2 muaj pagë dëmshpërblim.\n\nRuaj çdo letër e mesazh: për padi ke 180 ditë."
+        }
+      ],
+      "caption": "Kodi i Punës, neni 144: pas periudhës së provës, kur punëdhënësi mendon të zgjidhë kontratën, duhet të të njoftojë me shkrim të paktën 72 orë para një takimi dhe të bisedojë me ty. Nëse e shkel këtë procedurë, të detyrohet një dëmshpërblim i barabartë me 2 muaj pagë, mbi dëmshpërblimet e tjera.\nNeni 146: kur largimi s'ka shkaqe të arsyeshme, dëmshpërblimi shkon deri 1 vit pagë; padia bëhet brenda 180 ditëve nga fundi i afatit të njoftimit.\n\nDërgoja atij që e larguan me një telefonatë.\n\n#suksesishqip #ligji #puna #ligji"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Rroga + ligji: paga minimale. Burimet: VKM për pagën minimale 50.000 bruto nga 1 janari 2026 (Javanews); kontributet e punëmarrësit 11,2%, tatim 0 deri 50.000 → 44.400 në dorë (sherbimekontabiliteti.al); 25,8% e të punësuarve janë me pagë minimale (INSTAT T2 2026, Ekofin); njoftime pune në Tiranë me 40.000 lekë për kamarier/e (duanjoftime, 29 nëntor 2026; orari s'u lexua, prandaj Reel-i thotë 'për 8 orë në ditë' si situatë e shikuesit, jo si fakt i njoftimit). Neni 14: me kohë të pjesshme, në përpjesëtim. Ankesa: ANKOHU. Llogaritje jona: 44.400 − 40.000 = 4.400 × 12 = 52.800. Shikuesi merr: kufirin dhe ku ankohet. Dërgohet: kamarierit, shitëses.",
+      "source_item": "https://javanews.al/zbardhet-i-plote-vendimi-i-qeverise-paga-minimale-rritet-ne-50-mije-leke-hyn-ne-fuqi-nga-1-janari-2026/",
+      "sources": [
+        "https://javanews.al/zbardhet-i-plote-vendimi-i-qeverise-paga-minimale-rritet-ne-50-mije-leke-hyn-ne-fuqi-nga-1-janari-2026/",
+        "https://ekofin.al/paga-mesatare-arrin-92150-leke-por-1-ne-4-te-punesuar-jane-me-page-minimale/",
+        "https://sherbimekontabiliteti.al/guida/tatimi-mbi-pagen-shkalla-progresive-2025-formula-shembuj/",
+        "https://www.duanjoftime.com/al/njoftime-pune/c-23-id-629596",
+        "https://inspektoriatipunes.gov.al/denonco-shkelje-te-te-drejtave-ne-pune/",
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "8 orë në ditë",
+          "big": "40.000 lekë",
+          "sub": "paga minimale: 50.000 bruto",
+          "figure": "store",
+          "stamp": "NËN MINIMALEN",
+          "at": "minimale",
+          "text": "Punon 8 orë në ditë për 40.000 lekë, nën pagën minimale?",
+          "say": "Punon tetë orë në ditë për dyzet mijë lekë, nën pagën minimale?"
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "40.000",
+            "sub": "në dorë",
+            "figure": "money"
+          },
+          "right": {
+            "label": "44.400",
+            "sub": "minimumi në dorë",
+            "figure": "trophy"
+          },
+          "at": "44.400",
+          "text": "Nga janari, paga minimale është 50.000 bruto, rreth 44.400 në dorë.",
+          "say": "Nga janari, paga minimale është pesëdhjetë mijë bruto, rreth dyzet e katër mijë e katërqind në dorë."
+        },
+        {
+          "type": "count",
+          "kicker": "Çdo muaj",
+          "value": 4400,
+          "suffix": " lekë",
+          "label": "të mungojnë",
+          "at": "4.400",
+          "text": "Me 40.000 në dorë, të mungojnë të paktën 4.400 lekë në muaj.",
+          "say": "Me dyzet mijë në dorë, të mungojnë të paktën katër mijë e katërqind lekë në muaj."
+        },
+        {
+          "type": "icons",
+          "kicker": "Në një vit",
+          "title": "≈ 52.800 lekë",
+          "icon": "coin",
+          "n": 12,
+          "label": "12 muaj",
+          "at": "vit",
+          "text": "Në një vit, mbi 52.800 lekë.",
+          "say": "Në një vit, mbi pesëdhjetë e dy mijë e tetëqind lekë."
+        },
+        {
+          "type": "chat",
+          "kicker": "Vetëm një përjashtim:",
+          "reply": "Kohë e pjesshme",
+          "at": "pjesshme",
+          "text": "Më pak lejohet vetëm me kohë të pjesshme, sipas orëve."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Numëro orët e javës",
+          "at": "numëro",
+          "figure": "clock",
+          "text": "Sot numëro orët e javës dhe kërko fletëpagesën e nëntorit!"
+        }
+      ],
+      "caption": "Paga minimale nga 1 janari 2026: 50.000 lekë bruto në muaj për orar të plotë. Me kontributet e punëmarrësit (11,2%) dhe pa tatim, në dorë janë 44.400 lekë. Sipas INSTAT, rreth 1 në 4 të punësuar paguhet me pagën minimale.\n\nMe kohë të pjesshme, paga mund të jetë më e ulët, në përpjesëtim me orët (Kodi i Punës, neni 14).\n\nKu ankohesh: formulari \"ANKOHU\" i Inspektoratit të Punës, i cili thotë se e ruan anonimatin.\n\nDërgoja shokut që punon në bar me orar të plotë.\n\n#suksesishqip #paga #puna #rroga"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: kontrata e re dhe 'edhe 3 muaj provë'. Kodi i Punës neni 142(1), konfirmuar në dy botime + Deloitte/wageindicator: koha e provës janë 3 muajt e parë, me përjashtim kur palët kanë lidhur një kontratë për të njëjtën punë; mund të shkurtohet ose hiqet me shkrim. Afatet e njoftimit (142 dhe 143) vetëm si kontekst (Reel-i i papublikuar i 27 nëntorit flet për njoftimin, jo për provën e dytë). Shikuesi merr: krahasimin e dy kontratave. Dërgohet: kolegut me kontrata 6-mujore.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf",
+        "https://wageindicator.org/sq-al/pune-ne-shqiperi/ligji-i-punes/kontratat-dhe-heqjet-nga-puna"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Kontratë e re, e njëjta punë",
+          "big": "3 muaj",
+          "sub": "provë sërish?",
+          "figure": "clock",
+          "stamp": "JO",
+          "at": "provë",
+          "text": "Të rinovuan kontratën dhe të thanë: edhe 3 muaj provë?",
+          "say": "Të rinovuan kontratën dhe të thanë: edhe tre muaj provë?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 142:",
+          "reply": "S'ka provë të dytë",
+          "at": "njëjtën",
+          "text": "Kodi i Punës, neni 142: prova është 3 muajt e parë, jo kur ke pasur kontratë për të njëjtën punë.",
+          "say": "Kodi i Punës, neni njëqind e dyzet e dy: prova është tre muajt e parë, jo kur ke pasur kontratë për të njëjtën punë."
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Në provë",
+            "sub": "5 ditë njoftim",
+            "figure": "chart_down"
+          },
+          "right": {
+            "label": "Pas provës",
+            "sub": "deri 3 muaj njoftim",
+            "figure": "house"
+          },
+          "at": "saj",
+          "text": "Në provë të largojnë me 5 ditë njoftim, pas saj afati është më i gjatë.",
+          "say": "Në provë të largojnë me pesë ditë njoftim, pas saj afati është më i gjatë."
+        },
+        {
+          "type": "checks",
+          "rows": [
+            {
+              "label": "E njëjta punë",
+              "ok": true
+            },
+            {
+              "label": "Provë e dytë",
+              "ok": false
+            }
+          ],
+          "at": "vend",
+          "text": "Për të njëjtën punë, prova e dytë s'ka vend."
+        },
+        {
+          "type": "list",
+          "title": "Çfarë bën:",
+          "items": [
+            "Gjej kontratën",
+            "Shiko datën",
+            "Pyet me shkrim"
+          ],
+          "text": "Gjej kontratën e vjetër, shiko datën e fillimit, pyet me shkrim."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Krahaso dy kontratat",
+          "at": "krahaso",
+          "figure": "bulb",
+          "text": "Sot krahaso dy kontratat e tua, rresht pas rreshti!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 142: koha e provës janë 3 muajt e parë të punës, me përjashtim të rasteve kur palët kanë lidhur më parë një kontratë për të njëjtën punë. Prova mund të shkurtohet ose hiqet me marrëveshje me shkrim.\n\nPse ka rëndësi: gjatë provës, njoftimi për largim është vetëm 5 ditë; pas saj, afati shkon nga 2 javë deri në 3 muaj, sipas viteve (neni 143).\n\nDërgoja kolegut që ia rinovojnë kontratën çdo 6 muaj.\n\n#suksesishqip #kontrata #ligji #puna"
+    }
+  ]
+}

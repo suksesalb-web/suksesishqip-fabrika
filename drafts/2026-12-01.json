@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-01",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "tweet",
+      "time": "12:00",
+      "photo_query": "laptop with headphones on desk at night",
+      "note": "Side hustle tweet (Tue): anglishtja (gjuha që solli 67 387). Burimi: faqja e Preply për mësuesit e anglishtes (29 nëntor 2026: 47.183 mësues; mesatarja për jo-vendasit 20 $/orë) dhe faqja e komisionit të Preply (100% e mësimit provë me çdo student të ri, pastaj 33% → 18%). Lëvizja: nishë e ngushtë 'anglisht për shqipfolës', që një amerikan s'mund ta ofrojë. Shikuesi merr: titullin e profilit dhe çmimin e vërtetë të provës. Dërgohet: shokut që flet anglisht mirë.",
+      "source_item": "https://preply.com/en/online/english-tutors",
+      "sources": [
+        "https://preply.com/en/online/english-tutors",
+        "https://preply.com/en/blog/english-tutor-rates",
+        "https://help.preply.com/en/articles/4171383-preply-commission-model"
+      ],
+      "slides": [
+        {
+          "text": "Flet anglisht mirë dhe mbrëmjet i ke të lira?\n\nNë Preply ka 47.183 mësues anglishteje. Ata që s'e kanë gjuhë amtare marrin mesatarisht 20 dollarë ora.\n\nMos u bëj thjesht \"mësues anglishteje\": bëhu \"anglisht për shqipfolës\", me shpjegimet në shqip."
+        }
+      ],
+      "caption": "Kontrolluar më 29 nëntor 2026 në Preply: 47.183 mësues anglishteje; tarifa mesatare 27 $/orë për vendasit dhe 20 $/orë për jo-vendasit. Kujdes: Preply e mban krejt mësimin provë me çdo student të ri, pastaj merr 33% (që ulet deri 18% me orët).\n\nKjo s'është premtim fitimi: janë çmimet që paguajnë studentët për një orë.\n\nDërgoja shokut që flet anglisht më mirë se ti.\n\n#suksesishqip #sidehustle #anglisht #preply"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "signed job offer letter and pen on office desk",
+      "note": "Situatë pune me numër: oferta e punës. Burimi: Pew Research (5 prill 2023, 5.775 të rritur në SHBA): nga ata që kërkuan pagë më të lartë në ofertë, 28% morën sa kërkuan dhe 38% më shumë se oferta e parë (66% gjithsej); kërkuan vetëm 32% e burrave dhe 28% e grave. Shikuesi merr: fjalinë e saktë. Dërgohet: shoqes që po merr ofertë.",
+      "source_item": "https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/",
+      "sources": [
+        "https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/"
+      ],
+      "slides": [
+        {
+          "text": "Të ofruan punë me 80.000 lekë dhe the \"po\" menjëherë?\n\nNë një studim të Pew, 2 në 3 nga ata që kërkuan më shumë morën më shumë. Por kërkuan vetëm rreth 3 në 10.\n\nThuaj: \"Jam shumë i interesuar. A ka hapësirë te paga?\""
+        }
+      ],
+      "caption": "Pew Research Center (SHBA, 2023, 5.775 të rritur): nga ata që kërkuan pagë më të lartë kur morën ofertën, 28% morën sa kërkuan dhe 38% më shumë se oferta e parë. Kërkuan vetëm 32% e burrave dhe 28% e grave. Të dhënat janë amerikane: tregu ynë është tjetër, por pyetja kushton zero.\n\nDërgoja atij që ka intervistë këtë javë.\n\n#suksesishqip #puna #rroga #intervista"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Rroga + një e drejtë. Kodi i Punës neni 94(5), konfirmuar në dy botime + Deloitte: pushimet vjetore s'zëvendësohen me para, përveç kur mbaron marrëdhënia e punës dhe s'i ke marrë; atëherë paguhen. Pushimi vjetor 22 ditë pune (neni 92, ligji 91/2024; KPMG). Llogaritje jona: 60.000 bruto / 21,75 ditë pune (174 orë / 8) ≈ 2.760 lekë/ditë; 10 ditë ≈ 27.600 bruto. Shikuesi merr: fjalinë për të pyetur sa ditë ka. Dërgohet: kolegut që po ikën nga puna.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf",
+        "https://kpmg.com/al/en/home/insights/2024/08/recent-amendments-to-the-labor-code.html"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Ike nga puna?",
+          "big": "60.000 lekë",
+          "sub": "dhe 10 ditë pushime të pamarra",
+          "figure": "house",
+          "at": "pamarra",
+          "text": "Rroga 60.000 lekë dhe ike nga puna me 10 ditë pushime të pamarra?",
+          "say": "Rroga gjashtëdhjetë mijë lekë dhe ike nga puna me dhjetë ditë pushime të pamarra?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 94:",
+          "reply": "Paguhen në lekë",
+          "at": "paguhen",
+          "text": "Kodi i Punës, neni 94: kur mbaron puna, pushimet e pamarra paguhen.",
+          "say": "Kodi i Punës, neni nëntëdhjetë e katër: kur mbaron puna, pushimet e pamarra paguhen."
+        },
+        {
+          "type": "count",
+          "kicker": "Me 60.000 bruto",
+          "value": 2760,
+          "suffix": " lekë",
+          "label": "një ditë pune",
+          "at": "2.760",
+          "text": "Me 60.000 bruto, një ditë vlen rreth 2.760 lekë.",
+          "say": "Me gjashtëdhjetë mijë bruto, një ditë vlen rreth dy mijë e shtatëqind e gjashtëdhjetë lekë."
+        },
+        {
+          "type": "icons",
+          "kicker": "10 ditë",
+          "title": "≈ 27.600 lekë",
+          "icon": "clock",
+          "n": 10,
+          "label": "bruto, për ty",
+          "at": "dhjetë",
+          "text": "Dhjetë ditë bëjnë rreth 27.600 lekë bruto për ty.",
+          "say": "Dhjetë ditë bëjnë rreth njëzet e shtatë mijë e gjashtëqind lekë bruto për ty."
+        },
+        {
+          "type": "list",
+          "title": "Para ditës së fundit:",
+          "items": [
+            "Kërko ditët",
+            "Shiko fletëpagesën",
+            "Shkruaj me email"
+          ],
+          "text": "Kërko sa ditë të kanë mbetur, shiko fletëpagesën, shkruaj me email."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Pyet sa ditë ke",
+          "at": "pyet",
+          "figure": "smartphone",
+          "text": "Sot pyet me shkrim: sa ditë pushimi më kanë mbetur?"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 94, pika 5: pushimet vjetore nuk zëvendësohen me para, përveç kur marrëdhënia e punës mbaron dhe s'i ke marrë pushimet që të takojnë: atëherë të paguhen. Pushimi vjetor është të paktën 22 ditë pune në vit (neni 92).\n\nLlogaritja jonë: 60.000 bruto ÷ 21,75 ditë pune në muaj ≈ 2.760 lekë për ditë; 10 ditë ≈ 27.600 lekë bruto.\n\nDërgoja kolegut që po ikën nga puna.\n\n#suksesishqip #ligji #pushimet #rroga"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: pyetja e intervistës 'pse po ikën?'. Burimi: The Muse (Lily Zhang): mos fol keq për punën e vjetër, fol për çfarë kërkon përpara, jo për pagën në fillim; fjalia model 'gati për një vend që i vlerëson dhe i përdor më shumë aftësitë e mia' (përshtatur, jo e kopjuar). Shikuesi merr: fjalinë për ta thënë dhe 3 rregullat. Dërgohet: shokut që po kërkon punë.",
+      "source_item": "https://www.themuse.com/advice/4-better-ways-to-answer-why-are-you-leaving-your-job",
+      "sources": [
+        "https://www.themuse.com/advice/4-better-ways-to-answer-why-are-you-leaving-your-job"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Intervista e punës",
+          "big": "\"Pse ikën?\"",
+          "sub": "pyetja që të rrëzon",
+          "figure": "people",
+          "stamp": "GABIM",
+          "at": "shefi",
+          "text": "Në intervistë të pyesin pse po ikën nga puna, dhe ti thua: shefi?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Ata dëgjojnë:",
+          "reply": "\"Kështu do flasë edhe për ne\"",
+          "alarm": true,
+          "at": "ankohesh",
+          "text": "Kur ankohesh për shefin, ata mendojnë: kështu do flasë edhe për ne."
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Pas",
+            "sub": "çfarë s'të pëlqeu",
+            "figure": "chart_down"
+          },
+          "right": {
+            "label": "Përpara",
+            "sub": "çfarë kërkon",
+            "figure": "rocket"
+          },
+          "at": "përpara",
+          "text": "Fol për çfarë kërkon përpara, jo për çfarë lë pas."
+        },
+        {
+          "type": "chat",
+          "kicker": "Thuaj kështu:",
+          "reply": "\"Dua të përdor më shumë atë që di\"",
+          "at": "aftësitë",
+          "text": "Thuaj: jam gati për një vend ku aftësitë e mia përdoren më shumë."
+        },
+        {
+          "type": "list",
+          "title": "3 rregulla:",
+          "items": [
+            "Asnjë ankesë",
+            "Fol për të ardhmen",
+            "Rrogën më vonë"
+          ],
+          "text": "Asnjë ankesë, fol për të ardhmen, dhe rrogën lëre për më vonë."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Shkruaje fjalinë",
+          "at": "shkruaje",
+          "figure": "bulb",
+          "text": "Sot shkruaje fjalinë tënde dhe thuaje me zë tri herë!"
+        }
+      ],
+      "caption": "Pyetja \"Pse po ikën nga puna?\" bëhet pothuajse në çdo intervistë. Këshilla e The Muse: mos fol keq për punën apo shefin e vjetër, fol për atë që kërkon në punën e re, dhe pagën mos e nxirr si arsyen e parë.\n\nShembull: \"Jam gati për një vend ku aftësitë e mia përdoren më shumë.\" Për shefin e vështirë: \"Dua të punoj në një ekip më bashkëpunues.\"\n\nRuaje dhe dërgoja atij që ka intervistë.\n\n#suksesishqip #intervista #puna #cv"
+    }
+  ]
+}

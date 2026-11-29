@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-05",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "tweet",
+      "time": "12:00",
+      "photo_query": "smartphone banking app and coffee cup on table",
+      "note": "Side hustle tweet (Sat): pjesa që askush s'e thotë, si vijnë paratë në Shqipëri. Burimi: faqja e tarifave të PayPal Shqipëri (29 nëntor 2026): tërheqja në bankë 536 lekë, në kartë 552 lekë; këmbimi i monedhës 3–4%. Fiverr → Payoneer: transfertë në monedhë lokale 3 $, minimumi 20 $. Wise: banorët e Shqipërisë s'mund të mbajnë llogari Wise. Lëvizja: tërhiq rrallë, shuma më të mëdha. Shikuesi merr: si të mos humbasë tarifa pas çdo pune. Dërgohet: shokut që sapo mori pagesën e parë online.",
+      "source_item": "https://www.paypal.com/al/webapps/mpp/paypal-fees",
+      "sources": [
+        "https://www.paypal.com/al/webapps/mpp/paypal-fees",
+        "https://help.fiverr.com/hc/en-us/articles/14257019400465-Setting-up-Payoneer-as-a-payout-method",
+        "https://wise.com/help/articles/2813542/where-do-i-need-to-live-to-hold-money-with-wise"
+      ],
+      "slides": [
+        {
+          "text": "Di anglisht dhe more dollarët e parë nga Fiverr apo Upwork?\n\nTe PayPal në Shqipëri, çdo tërheqje në bankë kushton 536 lekë, dhe këmbimi i monedhës 3–4%.\n\nMos tërhiq pas çdo pune: mblidhi dhe tërhiqi një herë në muaj."
+        }
+      ],
+      "caption": "Kontrolluar më 29 nëntor 2026 në faqen e tarifave të PayPal për Shqipërinë: tërheqja në llogari bankare 536 lekë, në kartë 552 lekë; këmbimi i monedhës 3% ose 4%, sipas rastit. Nga Fiverr te Payoneer: transferta në bankë lokale 3 dollarë, minimumi 20 dollarë. Wise s'lejon llogari për banorët e Shqipërisë.\n\nZgjidh rrugën e parave para porosisë së parë.\n\nDërgoja shokut që punon në internet për klientë të huaj.\n\n#suksesishqip #sidehustle #paypal #fiverr"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "empty desk with two stacks of folders in office",
+      "note": "Situatë pune me numër shqiptar: kolegët që ikin jashtë dhe puna që mbetet. Burimi: studim i OKB-së për aftësitë (2.185 firma), sipas Koha Jonë (13 nëntor 2026): 10.551 punonjës dhanë dorëheqje brenda 12 muajve për të emigruar; 95% e firmave që kërkuan të punësonin kishin vështirësi. Shikuesi merr: pyetjen me shkrim para se të marrë punën e dytë mbi supe. Dërgohet: kolegut që po bën punën e dy vetëve.",
+      "source_item": "https://kohajone.com/aktualitet/alarmi-i-okb-se-bizneset-shqiptare-ne-krize-per-punonjes-mbi-10-mije-largohen-cdo-vit-drejt-emigracionit/",
+      "sources": [
+        "https://kohajone.com/aktualitet/alarmi-i-okb-se-bizneset-shqiptare-ne-krize-per-punonjes-mbi-10-mije-largohen-cdo-vit-drejt-emigracionit/"
+      ],
+      "slides": [
+        {
+          "text": "Kolegu iku në Gjermani dhe tani bën punën e dy vetëve?\n\nSipas një studimi të OKB-së, 10.551 punonjës ikën nga firmat shqiptare brenda një viti për të emigruar.\n\nPyet me shkrim: \"Kush e merr punën e tij, dhe a ndryshon paga ime?\""
+        }
+      ],
+      "caption": "Studimi i OKB-së për aftësitë në 2.185 firma shqiptare (Koha Jonë, 13 nëntor 2026): 10.551 punonjës dhanë dorëheqje brenda 12 muajve për të emigruar; 95% e firmave që provuan të punësonin patën vështirësi dhe gjysma thonë se u mungojnë punonjës.\n\nKur firma e ka të vështirë të gjejë njerëz, pyetja jote ka më shumë peshë.\n\nDërgoja kolegut që po mbulon edhe vendin bosh.\n\n#suksesishqip #puna #emigracioni #rroga"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Rroga vetë me daljen (formula e 18:00 kur s'është e drejtë ligjore): sa paguhet një gjuhë e huaj në Tiranë. Burimet: njoftime në duanjoftime (24–29 nëntor 2026): shërbim klienti në shqip 500–550 €; operatorë spanjisht/gjermanisht 1.000 € (merrjep: anglisht 1.000 €); italisht 'retention' me përvojë 1.500 €. Njoftimet s'thonë nëse paga është bruto apo neto: kjo bëhet hapi i Reel-it. EF SET: test anglishteje falas. Shikuesi merr: çfarë të pyesë dhe si ta vërtetojë nivelin. Dërgohet: kushëririt që flet anglisht e punon për 550 €.",
+      "source_item": "https://www.duanjoftime.com/al/njoftime-pune/c-23-id-630369",
+      "sources": [
+        "https://www.duanjoftime.com/al/njoftime-pune/c-23-id-630369",
+        "https://www.duanjoftime.com/al/njoftime-pune/c-23-id-619595",
+        "https://www.merrjep.al/njoftim/agent-dhe-teamleader-anglisht-canada/20143501",
+        "https://www.duanjoftime.com/al/njoftime-pune/c-23-id-628994",
+        "https://www.efset.org/"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Qendër thirrjesh, në shqip",
+          "big": "550 €",
+          "sub": "me gjuhë të huaj: 1.000 €",
+          "figure": "smartphone",
+          "at": "dyfishin",
+          "text": "Rroga 550 euro në një qendër thirrjesh në shqip, kur me një gjuhë të huaj ofrojnë dyfishin?",
+          "say": "Rroga pesëqind e pesëdhjetë euro në një qendër thirrjesh në shqip, kur me një gjuhë të huaj ofrojnë dyfishin?"
+        },
+        {
+          "type": "bars",
+          "kicker": "Njoftime në Tiranë, nëntor",
+          "left": {
+            "label": "500–550 €",
+            "sub": "në shqip"
+          },
+          "right": {
+            "label": "1.000 €",
+            "sub": "anglisht, spanjisht, gjermanisht"
+          },
+          "at": "1.000",
+          "text": "Këtë javë: 500 deri 550 euro në shqip, 1.000 me anglisht.",
+          "say": "Këtë javë: pesëqind deri pesëqind e pesëdhjetë euro në shqip, një mijë me anglisht."
+        },
+        {
+          "type": "count",
+          "kicker": "Italisht me përvojë",
+          "value": 1500,
+          "suffix": " €",
+          "label": "njoftim për mbajtjen e klientëve",
+          "at": "1.500",
+          "text": "Për italisht me përvojë, një njoftim shkon deri 1.500 euro.",
+          "say": "Për italisht me përvojë, një njoftim shkon deri një mijë e pesëqind euro."
+        },
+        {
+          "type": "chat",
+          "kicker": "Para se të pranosh:",
+          "reply": "\"Bruto apo neto?\"",
+          "at": "neto",
+          "text": "Para se të pranosh, pyet: bruto apo neto, dhe me sigurime?"
+        },
+        {
+          "type": "list",
+          "title": "Si e provon:",
+          "items": [
+            "Hap 3 njoftime",
+            "Bëj testin",
+            "Shkruaj nivelin"
+          ],
+          "text": "Hap tre njoftime, bëj testin falas, shkruaj nivelin në CV."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Bëj testin EF SET",
+          "at": "testin",
+          "figure": "laptop",
+          "text": "Sot bëj testin falas EF SET dhe shkruaje nivelin në CV!"
+        }
+      ],
+      "caption": "Njoftime pune në Tiranë, 24–29 nëntor 2026 (duanjoftime, merrjep): shërbim klienti në shqip 500–550 euro; operatorë me anglisht, spanjisht ose gjermanisht 1.000 euro; italisht për mbajtjen e klientëve, me përvojë deri 1.500 euro. Njoftimet s'thonë nëse paga është bruto apo neto dhe nëse ka sigurime: pyete gjithmonë.\n\nEF SET është test anglishteje falas në internet: niveli në CV vlen më shumë se \"anglisht shumë mirë\".\n\nDërgoja kushëririt që flet anglisht dhe punon për 550 euro.\n\n#suksesishqip #gjuhët #anglisht #rroga"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: puna edhe të dielën. Kodi i Punës neni 85, konfirmuar në dy botime: pushimi javor të paktën 36 orë, prej tyre 24 pa ndërprerje, përfshin të dielën (85(3): pushimi javor s'paguhet). Neni 83: java normale deri 40 orë; neni 90(2): s'mund të kërkohen orë shtesë kur ke bërë 48 orë në javë (neni 90 përmendur më 24 nëntor vetëm për 200 orë/vit). Shikuesi merr: çfarë të shënojë sot. Dërgohet: kolegut që s'ka pasur një të diel të lirë prej muajsh.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "6 ditë në javë?",
+          "big": "36 orë",
+          "sub": "pushimi javor, me të dielën",
+          "figure": "house",
+          "at": "dielën",
+          "text": "Punon 6 ditë dhe shefi të thërret edhe të dielën?",
+          "say": "Punon gjashtë ditë dhe shefi të thërret edhe të dielën?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 85:",
+          "reply": "36 orë, me të dielën",
+          "at": "36",
+          "text": "Kodi i Punës, neni 85: pushimi javor është të paktën 36 orë dhe përfshin të dielën.",
+          "say": "Kodi i Punës, neni tetëdhjetë e pesë: pushimi javor është të paktën tridhjetë e gjashtë orë dhe përfshin të dielën."
+        },
+        {
+          "type": "count",
+          "kicker": "Prej tyre",
+          "value": 24,
+          "suffix": " orë",
+          "label": "pa ndërprerje",
+          "at": "24",
+          "text": "Prej tyre, 24 orë duhet të jenë pa ndërprerje.",
+          "say": "Prej tyre, njëzet e katër orë duhet të jenë pa ndërprerje."
+        },
+        {
+          "type": "bars",
+          "kicker": "Java e punës",
+          "left": {
+            "label": "40 orë",
+            "sub": "java normale"
+          },
+          "right": {
+            "label": "48 orë",
+            "sub": "kufiri me orët shtesë"
+          },
+          "at": "48",
+          "text": "Java normale është 40 orë, dhe orët shtesë ndalen te 48.",
+          "say": "Java normale është dyzet orë, dhe orët shtesë ndalen te dyzet e tetë."
+        },
+        {
+          "type": "list",
+          "title": "Çfarë bën:",
+          "items": [
+            "Shëno orët",
+            "Shëno të dielat",
+            "Kërko me shkrim"
+          ],
+          "text": "Shëno orët e javës, shëno të dielat që punove, kërko me shkrim pushimin."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Numëro të dielat",
+          "at": "numëro",
+          "figure": "clock",
+          "text": "Sot numëro sa të diela ke punuar këtë muaj!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 85: pushimi javor është të paktën 36 orë, prej të cilave 24 orë pa ndërprerje, dhe përfshin të dielën. Neni 83: java normale e punës është jo më shumë se 40 orë. Neni 90: orë shtesë s'mund të kërkohen kur ke bërë 48 orë pune në javë.\n\nPuna ditën e pushimit paguhet më shumë: shiko kontratën dhe fletëpagesën.\n\nDërgoja kolegut që s'ka pasur një të diel të lirë prej muajsh.\n\n#suksesishqip #ligji #pushimi #puna"
+    }
+  ]
+}
