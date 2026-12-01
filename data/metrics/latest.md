@@ -1,4 +1,4 @@
-# What worked (our own numbers, 2026-11-30)
+# What worked (our own numbers, 2026-12-01)
 
 Written automatically by fabrika/post_metrics.py every morning. Read it before writing posts:
 build on the winners (same kind of hook and topic, new angle), and do not repeat what sits at the bottom.
