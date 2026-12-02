@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-02",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "tweet",
+      "time": "12:00",
+      "photo_query": "red pen correcting printed text on table",
+      "note": "Side hustle tweet (Wed): shkrimi i shqipes pa gabime (aftësi që e kanë shumë). Burimi: shërbimi i një shitësi nga Kameruni në Fiverr: korrigjim shqip dhe sllovenisht, 10 $ për deri 500 fjalë, 964 porosi të kryera (faqja e shërbimit, 29 nëntor 2026). Lëvizja: ti je vendas; titull që kap nevojën reale: shqipja e përkthyer me makinë. Pa sulmuar shitësin. Shikuesi merr: titullin e shërbimit. Dërgohet: shoqes që s'ia fal askujt gabimet e drejtshkrimit.",
+      "source_item": "https://fiverr.com/annahortense80/proofread-and-edit-albanian-and-slovenian-texts",
+      "sources": [
+        "https://fiverr.com/annahortense80/proofread-and-edit-albanian-and-slovenian-texts",
+        "https://help.fiverr.com/hc/en-us/articles/34069565843985"
+      ],
+      "slides": [
+        {
+          "text": "Shkruan shqip pa asnjë gabim?\n\nNë Fiverr, një shitës nga Kameruni ka mbi 900 porosi për korrigjim tekstesh në shqip e dy gjuhë sllave, nga 10 dollarë për 500 fjalë.\n\nTi je vendas: vendos në titull \"ndreq shqipen e përkthyer me makinë\"."
+        }
+      ],
+      "caption": "Kontrolluar në faqen e shërbimit në Fiverr (29 nëntor 2026; më 2 dhjetor shërbimi ishte ende aktiv): korrigjim tekstesh në shqip, sllovakisht dhe sllovenisht, paketa bazë 10 dollarë deri 500 fjalë, 964 porosi të kryera. Fiverr mban 20%.\n\nKërkesa ekziston. Një vendas e kap më mirë tekstin që duket si i përkthyer nga Google.\n\nKjo s'është premtim fitimi: janë çmimet që paguan klienti për një punë.\n\nDërgoja shoqes që t'i gjen gabimet në çdo mesazh.\n\n#suksesishqip #sidehustle #fiverr #shqip"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "bank card and calendar on desk end of month",
+      "note": "Zëvendësim i ditës (rregulli i postimeve të papublikuara): tweet-i i 28 nëntorit (neni 116) nuk doli kurrë për shkak të dështimit të render-it. Zëvendëson tweet-in e shpenzimeve të makinës (neni 126–127), që i flet një grupi të ngushtë (kush bën rrugë me makinën e vet). Data e pagesës i takon çdokujt me rrogë, dhe tani në fillim të dhjetorit shumë presin ende rrogën e nëntorit. Neni 116 dhe 118 rikontrolluar më 2 dhjetor në botimin 2024.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "slides": [
+        {
+          "text": "Rroga e nëntorit të vjen më 15 dhjetor?\n\nKodi i Punës (neni 116): paga mujore paguhet në fund të çdo muaji, përveç kur keni rënë dakord ndryshe me shkrim.\n\nHap kontratën sot dhe gjej rreshtin për datën e pagesës."
+        }
+      ],
+      "caption": "Kodi i Punës, neni 116: kur paga llogaritet në muaj, paguhet në fund të çdo muaji, nëse s'është rënë dakord ndryshe me shkrim. Neni 118: paga paguhet përmes bankës.\n\nNëse kontrata s'thotë asgjë për datën, pyet me shkrim: \"Cila është data e pagesës së rrogës sipas kontratës?\"\n\nDërgoja kolegut që e pret rrogën çdo muaj në një datë tjetër.\n\n#suksesishqip #rroga #puna #ligji"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Rroga + një e drejtë, me kohën e duhur (dhjetor = muaji i bonuseve). Kodi i Punës neni 114, konfirmuar në dy botime: bonusi i veçantë jepet vetëm me marrëveshje; por kur paguhet 3 vjet rresht pa rezerva të shprehura, punëdhënësi detyrohet ta vazhdojë; kur ikën para kohës, jepet në përpjesëtim me kohën e punuar. Shikuesi merr: çfarë provash të mbledhë sot. Dërgohet: kolegëve që marrin bonus çdo dhjetor.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Bonusi i dhjetorit",
+          "big": "80.000 lekë",
+          "sub": "3 dhjetorë radhazi me bonus",
+          "figure": "trophy",
+          "at": "dhuratë",
+          "text": "Rroga 80.000 lekë dhe 3 dhjetorë radhazi me bonus: tani s'është më dhuratë!",
+          "say": "Rroga tetëdhjetë mijë lekë dhe tre dhjetorë radhazi me bonus: tani s'është më dhuratë!"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 114:",
+          "reply": "Detyrohet ta vazhdojë",
+          "at": "detyrohet",
+          "text": "Kodi i Punës, neni 114: kur bonusi jepet tre vjet rresht pa rezervë, firma detyrohet ta vazhdojë.",
+          "say": "Kodi i Punës, neni njëqind e katërmbëdhjetë: kur bonusi jepet tre vjet rresht pa rezervë, firma detyrohet ta vazhdojë."
+        },
+        {
+          "type": "checks",
+          "rows": [
+            {
+              "label": "3 vjet rresht",
+              "ok": true
+            },
+            {
+              "label": "Pa asnjë rezervë",
+              "ok": true
+            },
+            {
+              "label": "\"Vetëm këtë vit\"",
+              "ok": false
+            }
+          ],
+          "at": "vlen",
+          "text": "Vlen kur s'të kanë thënë qartë që bonusi ishte vetëm për atë vit."
+        },
+        {
+          "type": "count",
+          "kicker": "Ikën më herët?",
+          "value": 6,
+          "suffix": "/12",
+          "label": "muaj = gjysma e bonusit",
+          "at": "muajve",
+          "text": "Edhe nëse ikën para dhjetorit, të takon pjesa sipas muajve që punove."
+        },
+        {
+          "type": "list",
+          "title": "Mblidh provat:",
+          "items": [
+            "Tre fletëpagesa",
+            "Nxjerrja bankare",
+            "Çdo email"
+          ],
+          "text": "Tre fletëpagesat e dhjetorit, nxjerrja bankare, çdo email për bonusin."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Gjej 3 fletëpagesat",
+          "at": "gjej",
+          "figure": "money",
+          "text": "Sot gjej fletëpagesat e tre dhjetorëve të fundit!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 114: shpërblimi i veçantë mbi pagën jepet kur palët bien dakord. Por kur punëdhënësi paguan një shpërblim vjetor tre vjet rresht, pa rezerva të shprehura, detyrohet ta vazhdojë edhe në të ardhmen. Nëse puna mbaron para se të vijë koha e bonusit, ai jepet në përpjesëtim me kohën e punuar.\n\nKujdes: nëse kontrata e lidh bonusin me rezultatet, ose të kanë shkruar që është vetëm për atë vit, rregulli ndryshon.\n\nDërgoja kolegut që e pret bonusin çdo dhjetor.\n\n#suksesishqip #ligji #bonusi #rroga"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: 'sot s'ka punë, shko në shtëpi pa pagesë'. Kodi i Punës neni 129, konfirmuar në dy botime: nëse punëdhënësi refuzon të të japë punë për një arsye që s'lidhet me ty, detyrohet të të paguajë; mund të zbresë atë që ke kursyer për shkak të pengesës. Llogaritje jona: 60.000 / 21,75 ≈ 2.760 lekë/ditë. Shikuesi merr: çfarë të ruajë. Dërgohet: kamarierit, punëtorit sezonal, shitëses.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Shefi:",
+          "big": "\"S'ka punë\"",
+          "sub": "shko në shtëpi, pa pagesë",
+          "figure": "store",
+          "stamp": "NENI 129",
+          "at": "pagesë",
+          "text": "Shefi të thotë: sot s'ka punë, shko në shtëpi, pa pagesë?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 129:",
+          "reply": "Të paguan njësoj",
+          "at": "paguajë",
+          "text": "Kodi i Punës, neni 129: kur s'të jep punë për arsye që s'lidhen me ty, duhet të të paguajë.",
+          "say": "Kodi i Punës, neni njëqind e njëzet e nëntë: kur s'të jep punë për arsye që s'lidhen me ty, duhet të të paguajë."
+        },
+        {
+          "type": "count",
+          "kicker": "Me rrogë 60.000 bruto",
+          "value": 2760,
+          "suffix": " lekë",
+          "label": "për çdo ditë të tillë",
+          "at": "2.760",
+          "text": "Me 60.000 bruto, çdo ditë e tillë vlen rreth 2.760 lekë.",
+          "say": "Me gjashtëdhjetë mijë bruto, çdo ditë e tillë vlen rreth dy mijë e shtatëqind e gjashtëdhjetë lekë."
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Pak klientë",
+            "sub": "rreziku i firmës",
+            "figure": "chart_down"
+          },
+          "right": {
+            "label": "Rroga jote",
+            "sub": "mbetet",
+            "figure": "money"
+          },
+          "at": "firmës",
+          "text": "Pak klientë apo mungesë malli janë rreziku i firmës, jo yti."
+        },
+        {
+          "type": "list",
+          "title": "Çfarë bën:",
+          "items": [
+            "Shëno datën",
+            "Ruaj mesazhin",
+            "Shiko fletëpagesën"
+          ],
+          "text": "Shëno datën, ruaj mesazhin e shefit, shiko fletëpagesën."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Ruaj mesazhet",
+          "at": "ruaj",
+          "figure": "smartphone",
+          "text": "Sot ruaj çdo mesazh ku të thonë mos eja!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 129: nëse punëdhënësi refuzon të të japë punë për një arsye që s'lidhet me ty, detyrohet të të paguajë edhe kur nuk punon. Ai mund të zbresë vetëm atë që ke kursyer për shkak se s'punove.\n\nLlogaritja jonë: me 60.000 lekë bruto, një ditë pune vlen rreth 2.760 lekë.\n\nDërgoja atij që e kthejnë në shtëpi sa herë që lokali është bosh.\n\n#suksesishqip #ligji #rroga #puna"
+    }
+  ]
+}
