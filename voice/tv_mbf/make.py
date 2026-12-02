@@ -1,5 +1,5 @@
 """One-off: Riko voice-over for the Medical & Beauty Fair TV spot (not part of the posting pipeline)."""
-import base64, json, os, subprocess, time
+import base64, json, os, time, wave
 from pathlib import Path
 import requests
 
@@ -27,10 +27,12 @@ def tts(text, out):
                                   headers={"x-goog-api-key": KEY}, json=body, timeout=180)
                 if r.status_code == 200:
                     part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
-                    raw = base64.b64decode(part["data"]); src = out.with_suffix(".raw"); src.write_bytes(raw)
-                    inp = ["-i", str(src)] if raw[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(src)]
-                    subprocess.run(["ffmpeg", "-y", "-v", "error", *inp, "-ar", "48000", "-ac", "1", str(out)], check=True)
-                    src.unlink()
+                    raw = base64.b64decode(part["data"])
+                    if raw[:4] == b"RIFF":
+                        out.write_bytes(raw)
+                    else:  # 16-bit PCM, 24 kHz mono
+                        with wave.open(str(out), "wb") as w:
+                            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(raw)
                     print("OK", out.name, model)
                     return
                 errs.append(f"{model} {r.status_code} {r.text[:160]}")

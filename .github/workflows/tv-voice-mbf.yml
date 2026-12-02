@@ -16,7 +16,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get install -y -qq ffmpeg > /dev/null
       - run: pip install requests
       - name: Generate Riko voice-over
         env:
