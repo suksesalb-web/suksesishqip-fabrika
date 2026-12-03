@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-03",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "tweet",
+      "time": "12:00",
+      "photo_query": "laptop showing ads on screen in living room evening",
+      "note": "Side hustle tweet (Thu): italisht + anglisht, një njoftim real për Shqipërinë. Burimi: TELUS International, 'Personalized Internet Ads Assessor – Italian Speakers in Albania' (Tiranë, nga shtëpia, kohë e pjesshme, pa orar fiks; kërkon 3 vjet banim në Shqipëri, anglisht dhe italisht profesionale, test me libër të hapur; TELUS 'nuk kërkon kurrë depozitë'). Paga NUK shkruhet në njoftim: e themi hapur. Rrezik: njoftimi mund të mbyllet; dita duhet ta rikontrollojë. Shikuesi merr: ku aplikon dhe si dallon mashtrimin. Dërgohet: kushëririt që ka jetuar në Itali.",
+      "source_item": "https://www.careers-page.com/telus-international/job/LRW6WR96",
+      "sources": [
+        "https://www.careers-page.com/telus-international/job/LRW6WR96",
+        "https://jobgether.com/offer/697645e673a8e8b5e77a6509-personalized-internet-ads-assessor-italian-speakers-in-albania"
+      ],
+      "slides": [
+        {
+          "text": "Di italisht dhe anglisht, dhe jeton në Shqipëri prej 3 vjetësh?\n\nTELUS kërkon \"vlerësues reklamash\" nga shtëpia, me kohë të pjesshme, pa orar fiks. Paga s'shkruhet: pyete para testit.\n\nKush të kërkon depozitë për këtë punë, s'është TELUS."
+        }
+      ],
+      "caption": "Njoftimi i TELUS International për \"vlerësues reklamash\" që flasin italisht në Shqipëri ishte në faqen e tyre të punësimit më 29 nëntor 2026: punë nga shtëpia, me kohë të pjesshme, si bashkëpunëtor i pavarur; kërkon anglisht dhe italisht në nivel profesional, 3 vjet banim në Shqipëri, kompjuter dhe internet tëndin, dhe një test.\n\nPagën njoftimi s'e jep. TELUS shkruan vetë që s'kërkon kurrë depozitë.\n\nDërgoja atij që u kthye nga Italia.\n\n#suksesishqip #sidehustle #italisht #puna"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "student with backpack walking into a cafe in the morning",
+      "note": "Një e drejtë e Kodit të Punës: puna me kohë të pjesshme. Neni 14(2), konfirmuar në dy botime: të njëjtat të drejta si kolegët me kohë të plotë që bëjnë të njëjtën punë; kur të drejtat varen nga koha e punës, në përpjesëtim. Shikuesi merr: fjalinë e pyetjes. Dërgohet: studentit që punon në bar.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "slides": [
+        {
+          "text": "Punon me kohë të pjesshme dhe të thonë që pushime s'ke?\n\nKodi i Punës (neni 14): ke të njëjtat të drejta si kolegët me kohë të plotë, dhe kur ato varen nga orët, në përpjesëtim.\n\nPyet me shkrim: \"Sa ditë pushim më takojnë këtë vit?\""
+        }
+      ],
+      "caption": "Kodi i Punës, neni 14: punëmarrësit me kohë të pjesshme gëzojnë të njëjtat të drejta si ata me kohë të plotë që bëjnë të njëjtën punë. Kur një e drejtë lidhet drejtpërdrejt me kohën e punës, ajo jepet në përpjesëtim. Punëdhënësi duhet të të njoftojë edhe kur hapet një vend me kohë të plotë.\n\nDërgoja studentit që punon 4 orë në ditë.\n\n#suksesishqip #ligji #studentet #puna"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Rroga + një e drejtë. Kodi i Punës neni 96, konfirmuar në dy botime: 5 ditë pushim të paguar për martesën ose vdekjen e bashkëshortit/bashkëjetuesit, prindërve e gjyshërve, fëmijëve e nipërve; 3 ditë të paguara për bashkëshortin kur lind fëmija; deri 30 ditë pa pagesë për sëmundje të rëndë në familje. Janë leje më vete nga pushimi vjetor (të paktën 4 javë). Llogaritje jona: 50.000/21,75 × 5 ≈ 11.500 bruto. Shikuesi merr: emailin me datat dhe nenin. Dërgohet: shokut që martohet, babait të ri.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf",
+        "https://wageindicator.org/sq-al/pune-ne-shqiperi/ligji-i-punes/pergjegjesite-familjare"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "Martohesh?",
+          "big": "50.000 lekë",
+          "sub": "5 ditë të paguara, veç pushimeve",
+          "figure": "people",
+          "at": "paguara",
+          "text": "Rroga 50.000 lekë dhe martohesh: 5 ditë të paguara, pa prekur pushimet!",
+          "say": "Rroga pesëdhjetë mijë lekë dhe martohesh: pesë ditë të paguara, pa prekur pushimet!"
+        },
+        {
+          "type": "list",
+          "title": "Neni 96, ditë të paguara:",
+          "items": [
+            "Pesë: martesa",
+            "Pesë: humbja",
+            "Tre: lindja"
+          ],
+          "text": "Pesë ditë për martesën, pesë kur humbet një prind apo fëmijë, tre kur të lind fëmija."
+        },
+        {
+          "type": "count",
+          "kicker": "Me 50.000 bruto",
+          "value": 11500,
+          "suffix": " lekë",
+          "label": "vlejnë 5 ditë",
+          "at": "11.500",
+          "text": "Me 50.000 bruto, pesë ditë vlejnë rreth 11.500 lekë.",
+          "say": "Me pesëdhjetë mijë bruto, pesë ditë vlejnë rreth njëmbëdhjetë mijë e pesëqind lekë."
+        },
+        {
+          "type": "chat",
+          "kicker": "Shefi:",
+          "reply": "\"Merri nga pushimet\"",
+          "alarm": true,
+          "at": "pushimet",
+          "text": "Nëse shefi të thotë t'i marrësh nga pushimet, s'është e njëjta gjë."
+        },
+        {
+          "type": "versus",
+          "left": {
+            "label": "Pushimi vjetor",
+            "sub": "të paktën 4 javë",
+            "figure": "house"
+          },
+          "right": {
+            "label": "Neni 96",
+            "sub": "ditë më vete",
+            "figure": "people"
+          },
+          "at": "veç",
+          "text": "Pushimi vjetor është të paktën 4 javë, dhe këto ditë janë veç.",
+          "say": "Pushimi vjetor është të paktën katër javë, dhe këto ditë janë veç."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Shkruaji shefit",
+          "at": "shkruaji",
+          "figure": "smartphone",
+          "text": "Sot shkruaji shefit me email datat dhe nenin 96!",
+          "say": "Sot shkruaji shefit me email datat dhe nenin nëntëdhjetë e gjashtë!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 96: 5 ditë pushim të paguar kur martohesh, ose kur të vdes bashkëshorti, një prind, gjysh, fëmijë apo nip/mbesë. 3 ditë të paguara për bashkëshortin ose bashkëjetuesin kur lind fëmija. Deri në 30 ditë pa pagesë për sëmundje të rëndë në familje, me raport mjekësor. Këto janë veç pushimit vjetor prej të paktën 4 javësh.\n\nLlogaritja jonë: me 50.000 lekë bruto, 5 ditë vlejnë rreth 11.500 lekë.\n\nDërgoja shokut që martohet këtë vit.\n\n#suksesishqip #ligji #martesa #puna"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: rritja e rrogës pas vitesh pa rritje. Burimet: ADP Pay Insights, tetor 2026 (sipas Staffing Industry Analysts, 4 nëntor 2026): paga bazë +4,8% për ata që ndërruan punë, +3,0% për ata që qëndruan; Ramit Sethi, udhëzuesi i rritjes: email për 30 minuta, arritje me shifra, shuma e qartë, dhe kur thonë 's'ka buxhet': 'çfarë duhet të ndodhë…'. Fjalitë janë tonat, jo përkthim. Shikuesi merr: emailin dhe fjalinë kundër 's'ka buxhet'. Dërgohet: kolegut pa rritje.",
+      "source_item": "https://iwillteachyoutoberich.com/the-ultimate-guide-to-getting-a-raise",
+      "sources": [
+        "https://iwillteachyoutoberich.com/the-ultimate-guide-to-getting-a-raise",
+        "https://www.staffingindustry.com/news/global-daily-news/private-sector-jobs-up-by-86000-workers-see-big-earnings-boost"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "3 vjet pa rritje?",
+          "big": "70.000 lekë",
+          "sub": "e njëjta rrogë që nga 2023",
+          "figure": "chart_down",
+          "at": "rritje",
+          "text": "Rroga 70.000 lekë dhe tre vjet pa asnjë rritje?",
+          "say": "Rroga shtatëdhjetë mijë lekë dhe tre vjet pa asnjë rritje?"
+        },
+        {
+          "type": "bars",
+          "kicker": "SHBA, tetor 2026",
+          "left": {
+            "label": "+3,0%",
+            "sub": "qëndruan"
+          },
+          "right": {
+            "label": "+4,8%",
+            "sub": "ndërruan punë"
+          },
+          "at": "ndërroi",
+          "text": "Në SHBA, kush ndërroi punë mori +4,8% në pagën bazë, kush qëndroi +3%.",
+          "say": "Në SHBA, kush ndërroi punë mori plus katër pikë tetë për qind në pagën bazë, kush qëndroi plus tre."
+        },
+        {
+          "type": "chat",
+          "kicker": "Para se të ikësh:",
+          "reply": "\"Dua 30 minuta për rrogën\"",
+          "at": "30",
+          "text": "Kërkoji shefit me email 30 minuta për rrogën dhe punën e këtij viti.",
+          "say": "Kërkoji shefit me email tridhjetë minuta për rrogën dhe punën e këtij viti."
+        },
+        {
+          "type": "list",
+          "title": "Në takim:",
+          "items": [
+            "Tri arritje",
+            "Shifra",
+            "Shuma"
+          ],
+          "text": "Tri arritje me shifra, dhe shuma që kërkon, e thënë qartë."
+        },
+        {
+          "type": "chat",
+          "kicker": "Nëse thotë \"s'ka buxhet\":",
+          "reply": "\"Çfarë duhet të ndodhë?\"",
+          "at": "ndodhë",
+          "text": "Nëse thotë s'ka buxhet, pyet: çfarë duhet të ndodhë që ta rishikojmë në mars?"
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Shkruaj email-in",
+          "at": "shkruaj",
+          "figure": "laptop",
+          "text": "Sot shkruaj email-in me dy rreshta dhe dërgoje nesër në mëngjes!"
+        }
+      ],
+      "caption": "ADP (SHBA, tetor 2026): paga bazë u rrit 4,8% për ata që ndërruan punë dhe 3,0% për ata që qëndruan. Para se të ikësh, kërkoje.\n\nMetoda e Ramit Sethit, me fjalët tona: një email i shkurtër për 30 minuta takim për pagën; në takim 3 arritje me shifra dhe shuma e saktë; nëse thonë \"s'ka buxhet\", pyet çfarë duhet të ndodhë që ta rishikoni në një datë të caktuar.\n\nEmail-i: \"Përshëndetje, a mund të gjejmë 30 minuta javën e ardhshme për të folur për pagën dhe punën time këtë vit? Faleminderit.\"\n\nDërgoja kolegut që s'ka marrë rritje prej vitesh.\n\n#suksesishqip #rritja #puna #rroga"
+    }
+  ]
+}
