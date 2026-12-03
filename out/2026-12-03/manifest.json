@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-03",
+  "rendered_at": 1796279595,
+  "posts": [
+    {
+      "id": "p1",
+      "status": "rendered",
+      "files": [
+        "out/2026-12-03/p1/01.jpg"
+      ],
+      "photo": {
+        "pixabay_id": "9181557",
+        "page": "https://pixabay.com/photos/sofa-side-table-aesthetic-wall-9181557/",
+        "query": "laptop showing ads on screen in living room evening"
+      }
+    },
+    {
+      "id": "p2",
+      "status": "rendered",
+      "files": [
+        "out/2026-12-03/p2/01.jpg"
+      ],
+      "photo": {
+        "pixabay_id": "594281",
+        "page": "https://pixabay.com/photos/joy-children-woman-go-home-school-594281/",
+        "query": "student with backpack walking into a cafe in the morning"
+      }
+    },
+    {
+      "id": "p3",
+      "status": "rendered",
+      "files": [
+        "out/2026-12-03/p3/reel.mp4",
+        "out/2026-12-03/p3/frame-01.jpg",
+        "out/2026-12-03/p3/frame-02.jpg",
+        "out/2026-12-03/p3/frame-03.jpg",
+        "out/2026-12-03/p3/frame-04.jpg",
+        "out/2026-12-03/p3/frame-05.jpg",
+        "out/2026-12-03/p3/frame-06.jpg"
+      ],
+      "photo": null,
+      "reel": {
+        "video": null,
+        "music": "cinematic-1.mp3",
+        "voice": "gemini:Riko",
+        "voice_sync": "split",
+        "voice_speed": 1.07,
+        "sfx": 21,
+        "engine": "hype",
+        "look": "grafit",
+        "duration": 26.96,
+        "shots": [
+          {
+            "frame": "frame-01.jpg",
+            "beat": 1,
+            "start": 0.0
+          },
+          {
+            "frame": "frame-02.jpg",
+            "beat": 2,
+            "start": 5.32
+          },
+          {
+            "frame": "frame-03.jpg",
+            "beat": 3,
+            "start": 10.18
+          },
+          {
+            "frame": "frame-04.jpg",
+            "beat": 4,
+            "start": 14.47
+          },
+          {
+            "frame": "frame-05.jpg",
+            "beat": 5,
+            "start": 18.1
+          },
+          {
+            "frame": "frame-06.jpg",
+            "beat": 6,
+            "start": 22.57
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "status": "rendered",
+      "files": [
+        "out/2026-12-03/p4/reel.mp4",
+        "out/2026-12-03/p4/frame-01.jpg",
+        "out/2026-12-03/p4/frame-02.jpg",
+        "out/2026-12-03/p4/frame-03.jpg",
+        "out/2026-12-03/p4/frame-04.jpg",
+        "out/2026-12-03/p4/frame-05.jpg",
+        "out/2026-12-03/p4/frame-06.jpg"
+      ],
+      "photo": null,
+      "reel": {
+        "video": null,
+        "music": "cinematic-2.mp3",
+        "voice": "gemini:Riko",
+        "voice_sync": "split",
+        "voice_speed": 1.07,
+        "sfx": 7,
+        "engine": "hype",
+        "look": "grafit",
+        "duration": 30.51,
+        "shots": [
+          {
+            "frame": "frame-01.jpg",
+            "beat": 1,
+            "start": 0.0
+          },
+          {
+            "frame": "frame-02.jpg",
+            "beat": 2,
+            "start": 2.84
+          },
+          {
+            "frame": "frame-03.jpg",
+            "beat": 3,
+            "start": 10.4
+          },
+          {
+            "frame": "frame-04.jpg",
+            "beat": 4,
+            "start": 14.94
+          },
+          {
+            "frame": "frame-05.jpg",
+            "beat": 5,
+            "start": 19.56
+          },
+          {
+            "frame": "frame-06.jpg",
+            "beat": 6,
+            "start": 24.73
+          }
+        ]
+      }
+    }
+  ]
+}
