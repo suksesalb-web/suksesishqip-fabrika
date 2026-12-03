@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "rendered_at": 1796279595,
+  "rendered_at": 1796279871,
   "posts": [
     {
       "id": "p1",
@@ -21,9 +21,9 @@
         "out/2026-12-03/p2/01.jpg"
       ],
       "photo": {
-        "pixabay_id": "594281",
-        "page": "https://pixabay.com/photos/joy-children-woman-go-home-school-594281/",
-        "query": "student with backpack walking into a cafe in the morning"
+        "pixabay_id": "8388244",
+        "page": "https://pixabay.com/photos/coffee-cappuccino-barista-caffeine-8388244/",
+        "query": "barista making coffee behind cafe counter"
       }
     },
     {
@@ -48,7 +48,7 @@
         "sfx": 21,
         "engine": "hype",
         "look": "grafit",
-        "duration": 26.96,
+        "duration": 29.76,
         "shots": [
           {
             "frame": "frame-01.jpg",
@@ -58,27 +58,27 @@
           {
             "frame": "frame-02.jpg",
             "beat": 2,
-            "start": 5.32
+            "start": 6.29
           },
           {
             "frame": "frame-03.jpg",
             "beat": 3,
-            "start": 10.18
+            "start": 11.96
           },
           {
             "frame": "frame-04.jpg",
             "beat": 4,
-            "start": 14.47
+            "start": 16.97
           },
           {
             "frame": "frame-05.jpg",
             "beat": 5,
-            "start": 18.1
+            "start": 20.2
           },
           {
             "frame": "frame-06.jpg",
             "beat": 6,
-            "start": 22.57
+            "start": 25.08
           }
         ]
       }
@@ -105,7 +105,7 @@
         "sfx": 7,
         "engine": "hype",
         "look": "grafit",
-        "duration": 30.51,
+        "duration": 30.47,
         "shots": [
           {
             "frame": "frame-01.jpg",
@@ -115,27 +115,27 @@
           {
             "frame": "frame-02.jpg",
             "beat": 2,
-            "start": 2.84
+            "start": 3.63
           },
           {
             "frame": "frame-03.jpg",
             "beat": 3,
-            "start": 10.4
+            "start": 10.7
           },
           {
             "frame": "frame-04.jpg",
             "beat": 4,
-            "start": 14.94
+            "start": 15.1
           },
           {
             "frame": "frame-05.jpg",
             "beat": 5,
-            "start": 19.56
+            "start": 19.31
           },
           {
             "frame": "frame-06.jpg",
             "beat": 6,
-            "start": 24.73
+            "start": 24.62
           }
         ]
       }
