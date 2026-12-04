@@ -1,8 +1,10 @@
 """Collect Buffer's per-post metrics for Instagram and TikTok (views, likes, comments, shares...).
 
 Usage: python fabrika/post_metrics.py   -> data/metrics/<date>.json
-Reads every published/*.json of the last 30 days and asks Buffer for each post's metrics
+Reads every published/*.json of the last 14 days and asks Buffer for each post's metrics
 (TikTok numbers are not available anywhere else). Read-only: publishes nothing.
+Stops asking Buffer at the first "Too many requests": failed calls keep the Buffer client
+rate-limited, and the same limit blocks publish.py (28 Nov - 3 Dec 2026: nothing could be published).
 Also writes data/metrics/latest.md: a short "what worked" ranking the daily run reads before writing.
 """
 import json, os, statistics
@@ -73,8 +75,9 @@ def summary(rows, now=None):
 
 
 def main():
-    since = date.today() - timedelta(days=30)
+    since = date.today() - timedelta(days=14)
     out = []
+    limited = False
     for f in sorted((ROOT / "published").glob("*.json")):
         try:
             d = date.fromisoformat(f.stem)
@@ -93,11 +96,16 @@ def main():
                 bid = ent.get("buffer_id")
                 if not bid:
                     continue
+                if limited:
+                    row[svc + "_error"] = "skipped: Buffer rate limit hit earlier in this run"
+                    continue
                 res = buffer({"id": bid})
                 post = (res.get("data") or {}).get("post") or {}
                 row[svc] = {m["type"]: m["value"] for m in (post.get("metrics") or [])}
                 if res.get("errors"):
                     row[svc + "_error"] = json.dumps(res["errors"])[:200]
+                    if "too many requests" in json.dumps(res["errors"]).lower():
+                        limited = True
             out.append(row)
             print(row["date"], pid, row.get("style"), "IG", row.get("instagram"), "TT", row.get("tiktok"))
     path = ROOT / "data" / "metrics" / f"{date.today().isoformat()}.json"
