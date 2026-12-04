@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "rendered_at": 1796365579,
+  "rendered_at": 1796365931,
   "posts": [
     {
       "id": "p1",
@@ -21,10 +21,10 @@
         "voice": "gemini:Riko",
         "voice_sync": "split",
         "voice_speed": 1.07,
-        "sfx": 11,
+        "sfx": 10,
         "engine": "hype",
         "look": "grafit",
-        "duration": 30.73,
+        "duration": 30.31,
         "shots": [
           {
             "frame": "frame-01.jpg",
@@ -34,27 +34,27 @@
           {
             "frame": "frame-02.jpg",
             "beat": 2,
-            "start": 4.24
+            "start": 3.97
           },
           {
             "frame": "frame-03.jpg",
             "beat": 3,
-            "start": 10.63
+            "start": 10.31
           },
           {
             "frame": "frame-04.jpg",
             "beat": 4,
-            "start": 14.83
+            "start": 14.55
           },
           {
             "frame": "frame-05.jpg",
             "beat": 5,
-            "start": 19.64
+            "start": 18.86
           },
           {
             "frame": "frame-06.jpg",
             "beat": 6,
-            "start": 24.22
+            "start": 23.49
           }
         ]
       }
@@ -66,9 +66,9 @@
         "out/2026-12-04/p2/01.jpg"
       ],
       "photo": {
-        "pixabay_id": "5791566",
-        "page": "https://pixabay.com/photos/businessman-smile-portrait-man-5791566/",
-        "query": "closed office door with empty corridor"
+        "pixabay_id": "3117027",
+        "page": "https://pixabay.com/photos/doors-indoors-house-wood-window-3117027/",
+        "query": "empty office hallway closed door"
       }
     },
     {
@@ -90,10 +90,10 @@
         "voice": "gemini:Riko",
         "voice_sync": "split",
         "voice_speed": 1.07,
-        "sfx": 28,
+        "sfx": 17,
         "engine": "hype",
         "look": "grafit",
-        "duration": 33.09,
+        "duration": 27.94,
         "shots": [
           {
             "frame": "frame-01.jpg",
@@ -103,27 +103,27 @@
           {
             "frame": "frame-02.jpg",
             "beat": 2,
-            "start": 5.02
+            "start": 4.28
           },
           {
             "frame": "frame-03.jpg",
             "beat": 3,
-            "start": 11.2
+            "start": 9.7
           },
           {
             "frame": "frame-04.jpg",
             "beat": 4,
-            "start": 16.75
+            "start": 14.59
           },
           {
             "frame": "frame-05.jpg",
             "beat": 5,
-            "start": 21.13
+            "start": 18.28
           },
           {
             "frame": "frame-06.jpg",
             "beat": 6,
-            "start": 26.02
+            "start": 22.07
           }
         ]
       }
@@ -150,7 +150,7 @@
         "sfx": 8,
         "engine": "hype",
         "look": "grafit",
-        "duration": 28.11,
+        "duration": 27.45,
         "shots": [
           {
             "frame": "frame-01.jpg",
@@ -160,27 +160,27 @@
           {
             "frame": "frame-02.jpg",
             "beat": 2,
-            "start": 3.29
+            "start": 3.35
           },
           {
             "frame": "frame-03.jpg",
             "beat": 3,
-            "start": 10.22
+            "start": 10.23
           },
           {
             "frame": "frame-04.jpg",
             "beat": 4,
-            "start": 14.81
+            "start": 15.09
           },
           {
             "frame": "frame-05.jpg",
             "beat": 5,
-            "start": 18.01
+            "start": 17.56
           },
           {
             "frame": "frame-06.jpg",
             "beat": 6,
-            "start": 22.49
+            "start": 22.45
           }
         ]
       }
