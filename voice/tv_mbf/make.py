@@ -7,10 +7,9 @@ D = Path(__file__).parent
 cfg = json.loads((D / "lines.json").read_text())
 KEY = os.environ["GEMINI_API_KEY"]
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-VOICE = "Riko"
 
 
-def tts(text, out):
+def tts(text, out, VOICE):
     style = cfg["style"]
     bodies = [
         {"contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": style}}]}],
@@ -43,7 +42,12 @@ def tts(text, out):
 
 
 out = D / "out"; out.mkdir(exist_ok=True)
-tts("\n\n".join(cfg["lines"]), out / "full.wav")
+for f in out.glob("*.wav"): f.unlink()
+main = cfg["voices"][0]
+tts("\n\n".join(cfg["lines"]), out / f"{main}-full.wav", main)
 for i, line in enumerate(cfg["lines"], 1):
     time.sleep(8)
-    tts(line, out / f"line{i:02d}.wav")
+    tts(line, out / f"{main}-line{i:02d}.wav", main)
+for v in cfg["voices"][1:]:
+    time.sleep(8)
+    tts("\n\n".join(cfg["lines"]), out / f"{v}-full.wav", v)
