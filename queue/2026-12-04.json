@@ -29,7 +29,7 @@
         {
           "type": "chat",
           "kicker": "Shkruaji ChatGPT-së:",
-          "reply": "\"Shkruaj një email të sjellshëm për shefin…\"",
+          "reply": "\"Shkruaj një email…\"",
           "at": "email",
           "text": "Shkruaji ChatGPT-së: shkruaj një email të sjellshëm në shqip për shefin, ku kërkoj këtë gjë."
         },
@@ -84,7 +84,7 @@
       "id": "p2",
       "style": "tweet",
       "time": "15:00",
-      "photo_query": "closed office door with empty corridor",
+      "photo_query": "empty office hallway closed door",
       "note": "Një e drejtë e Kodit të Punës: procedura e largimit. Neni 144(1) dhe (5), konfirmuar në dy botime + Deloitte: pas provës, punëdhënësi që mendon të të largojë duhet të të njoftojë me shkrim të paktën 72 orë para një takimi dhe të flasë me ty; pa këtë, dëmshpërblim 2 muaj pagë, mbi dëmshpërblimet e tjera. Neni 146: largimi pa shkaqe të arsyeshme → deri 1 vit pagë; padia brenda 180 ditëve nga fundi i afatit të njoftimit. Shikuesi merr: çfarë të kërkojë e të ruajë. Dërgohet: shokut që e larguan me një fjalë.",
       "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
       "sources": [
@@ -123,7 +123,7 @@
           "big": "40.000 lekë",
           "sub": "paga minimale: 50.000 bruto",
           "figure": "store",
-          "stamp": "NËN MINIMALEN",
+          "stamp": "ILEGALE",
           "at": "minimale",
           "text": "Punon 8 orë në ditë për 40.000 lekë, nën pagën minimale?",
           "say": "Punon tetë orë në ditë për dyzet mijë lekë, nën pagën minimale?"
@@ -155,12 +155,16 @@
           "say": "Me dyzet mijë në dorë, të mungojnë të paktën katër mijë e katërqind lekë në muaj."
         },
         {
-          "type": "icons",
+          "type": "bars",
           "kicker": "Në një vit",
-          "title": "≈ 52.800 lekë",
-          "icon": "coin",
-          "n": 12,
-          "label": "12 muaj",
+          "left": {
+            "label": "4.400 lekë",
+            "sub": "1 muaj"
+          },
+          "right": {
+            "label": "52.800 lekë",
+            "sub": "12 muaj"
+          },
           "at": "vit",
           "text": "Në një vit, të paktën 52.800 lekë.",
           "say": "Në një vit, të paktën pesëdhjetë e dy mijë e tetëqind lekë."
@@ -168,7 +172,7 @@
         {
           "type": "chat",
           "kicker": "Vetëm një përjashtim:",
-          "reply": "Kohë e pjesshme",
+          "reply": "Me më pak orë",
           "at": "pjesshme",
           "text": "Më pak lejohet vetëm me kohë të pjesshme, sipas orëve."
         },
@@ -225,7 +229,7 @@
             "figure": "chart_down"
           },
           "right": {
-            "label": "Pas provës",
+            "label": "Më pas",
             "sub": "deri 3 muaj njoftim",
             "figure": "house"
           },
