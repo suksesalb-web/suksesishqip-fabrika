@@ -1,0 +1,194 @@
+[
+ {
+  "date": "2026-11-21",
+  "id": "p1",
+  "time": "12:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Di italisht dhe mbrëmjet i ke të lira?\n\nNë Fiverr, përkthimet italisht–shqip nisin nga 5 dollarë, dhe disa nga këto ofer",
+  "tiktok": {},
+  "tiktok_error": "[{\"message\": \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePat"
+ },
+ {
+  "date": "2026-11-21",
+  "id": "p2",
+  "time": "15:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Paguan qira në Tiranë dhe s'të mbetet gjë për të kursyer?\n\nQiraja mesatare atje është 721 euro: 77% e pagës mesatare bru",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-21",
+  "id": "p3",
+  "time": "18:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Qira 400 euro me rrogë 700 euro: 57% e rrogës ikën para se të hash bukë!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-21",
+  "id": "p4",
+  "time": "21:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Këste me 0% interes, dhe rroga 70.000 lekë: sa të mbetet në janar?",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-22",
+  "id": "p1",
+  "time": "12:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Dy vjet me të njëjtën rrogë 60.000 lekë, dhe s'di si ta kërkosh rritjen?",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-22",
+  "id": "p2",
+  "time": "15:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Rroga 80.000 lekë dhe s'i ke marrë ende pushimet e këtij viti?\n\nKodi i Punës të jep të paktën 4 javë pushim të paguar në",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-22",
+  "id": "p3",
+  "time": "18:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Një kilovat-orë më shumë mund të ta rritë faturën e dritave me mbi 700 lekë!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-22",
+  "id": "p4",
+  "time": "21:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Tërheq 5.000 lekë te bankomati i një banke tjetër, dhe paguan deri 400 lekë komision!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-23",
+  "id": "p1",
+  "time": "12:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Di gjermanisht dhe mbrëmjet i ke të lira?\n\nNë Fiverr, faqja e përkthyesve të shqipes ka vetëm 12 profile, me 0,05–0,20 d",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-23",
+  "id": "p2",
+  "time": "15:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Punon sot, edhe pse është festë?\n\nKodi i Punës (neni 87): në festë zyrtare të paguhet të paktën 25% më shumë, plus po aq",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-23",
+  "id": "p3",
+  "time": "18:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Rroga 50.000 bruto: firma paguan 58.350, ti merr 44.400!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-23",
+  "id": "p4",
+  "time": "21:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Të pyesin në intervistë sa rrogë kërkon, dhe ti thua një numër të vetëm?",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-24",
+  "id": "p1",
+  "time": "12:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Di Excel më mirë se kolegët?\n\nNë Fiverr, pastrimi i një tabele kushton mesatarisht rreth 59 dollarë. Një model gati, 25 ",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-24",
+  "id": "p2",
+  "time": "15:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Të mbajtën 2.000 lekë nga rroga se u vonove 10 minuta?\n\nKodi i Punës (neni 122): gjobat që mbahen nga paga ndalohen, për",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-24",
+  "id": "p3",
+  "time": "18:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Rroga 60.000 lekë dhe rri pas orarit pa pagesë, kur ligji thotë +25%!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-24",
+  "id": "p4",
+  "time": "21:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Rroga 50.000 lekë dhe dhjetë dhurata nga 2.000: 40% e rrogës ikën!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-25",
+  "id": "p1",
+  "time": "12:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Ke telefon me kamerë të mirë dhe mbrëmjet të lira?\n\nVideot UGC për markat paguhen 150–200 dollarë secila për fillestarët",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-25",
+  "id": "p2",
+  "time": "15:00",
+  "style": "tweet",
+  "engine": null,
+  "first_line": "Të dërgojnë 500 euro nga jashtë çdo muaj?\n\nNë nëntor 2025 bënin rreth 48.330 lekë. Tani, me euron rreth 89 lekë, bëjnë r",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-25",
+  "id": "p3",
+  "time": "18:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Rroga 70.000 lekë dhe sëmuresh tri ditë: shefi s'mund të ta presë krejt!",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ },
+ {
+  "date": "2026-11-25",
+  "id": "p4",
+  "time": "21:00",
+  "style": "reel",
+  "engine": "hype",
+  "first_line": "Paguan 2.200 lekë për telefonin, kur të mjafton paketa 1.200?",
+  "instagram_error": "skipped: Buffer rate limit hit earlier in this run",
+  "tiktok_error": "skipped: Buffer rate limit hit earlier in this run"
+ }
+]

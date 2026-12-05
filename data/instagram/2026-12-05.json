@@ -1,0 +1,916 @@
+{
+  "date": "2026-12-05",
+  "our_account": {
+    "username": "suksesishqip",
+    "followers": 22
+  },
+  "outliers": [
+    {
+      "account": "garyvee",
+      "followers": 12466902,
+      "format": "reel",
+      "age_days": 0.5,
+      "likes": 81488,
+      "comments": 365,
+      "views": 1820076,
+      "score": 81.0,
+      "caption_start": "I took your questions from the backseat 🚙 on building a business, leading a team, and figuring out what success looks like for you. If you w",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgiL82hALA9/"
+    },
+    {
+      "account": "thegoodquote",
+      "followers": 22422022,
+      "format": "carousel",
+      "age_days": 1.7,
+      "likes": 56347,
+      "comments": 54,
+      "views": null,
+      "score": 64.07,
+      "caption_start": "So, can we talk about how often grieving people apologise for still hurting?⁠",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgfMjQ-DSWM/"
+    },
+    {
+      "account": "hormozi",
+      "followers": 5328114,
+      "format": "carousel",
+      "age_days": 2.1,
+      "likes": 47603,
+      "comments": 4879,
+      "views": null,
+      "score": 34.48,
+      "caption_start": "Comment “MAP” to get your free personalized Scaling Roadmap.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgeAajJCD24/"
+    },
+    {
+      "account": "sahilbloom",
+      "followers": 1038572,
+      "format": "reel",
+      "age_days": 3.3,
+      "likes": 161320,
+      "comments": 1414,
+      "views": 3578753,
+      "score": 26.26,
+      "caption_start": "RIP Michael Caine. His life philosophy changed mine.",
+      "hashtags": [
+        "growth",
+        "love",
+        "mindset",
+        "relationships"
+      ],
+      "url": "https://www.instagram.com/reel/Dga8PiNTvlu/"
+    },
+    {
+      "account": "ryanholiday",
+      "followers": 1327102,
+      "format": "reel",
+      "age_days": 3.6,
+      "likes": 8888,
+      "comments": 159,
+      "views": 559271,
+      "score": 25.94,
+      "caption_start": "This is the perfect book for our times.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgaWEgEPt4P/"
+    },
+    {
+      "account": "garyvee",
+      "followers": 12466902,
+      "format": "carousel",
+      "age_days": 1.2,
+      "likes": 17735,
+      "comments": 1880,
+      "views": null,
+      "score": 22.93,
+      "caption_start": "Comment “phone” to get an auto dm  with them ",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/Dggcz1FDGGQ/"
+    },
+    {
+      "account": "garyvee",
+      "followers": 12466902,
+      "format": "reel",
+      "age_days": 1.5,
+      "likes": 22652,
+      "comments": 238,
+      "views": 494474,
+      "score": 22.92,
+      "caption_start": "please share this with someone today, unfortunately it’s impossible for you not to have someone in your life who needs this, so pls text it ",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgfnsJAgPn0/"
+    },
+    {
+      "account": "entrepreneur",
+      "followers": 4636847,
+      "format": "carousel",
+      "age_days": 3.6,
+      "likes": 12150,
+      "comments": 154,
+      "views": null,
+      "score": 21.2,
+      "caption_start": "After rebuilding his life following addiction and a lost sense of identity, jb_copeland had to shift his mindset to get through.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgaLJuVFAVT/"
+    },
+    {
+      "account": "codiesanchez",
+      "followers": 3451066,
+      "format": "reel",
+      "age_days": 2.3,
+      "likes": 67318,
+      "comments": 803,
+      "views": 1102653,
+      "score": 17.16,
+      "caption_start": "Spotify gets hundreds of millions of people to brag about using their app, and it costs them nothing because they're using data they already",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgdgfNoijTp/"
+    },
+    {
+      "account": "garyvee",
+      "followers": 12466902,
+      "format": "reel",
+      "age_days": 1.5,
+      "likes": 14403,
+      "comments": 59,
+      "views": 183151,
+      "score": 14.3,
+      "caption_start": "Close your eyes and think of all the reasons you put yourself down and beat yourself up.. now take a deep breath...",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgfuVv5ME20/"
+    },
+    {
+      "account": "hormozi",
+      "followers": 5328114,
+      "format": "reel",
+      "age_days": 2.5,
+      "likes": 18455,
+      "comments": 2411,
+      "views": 623379,
+      "score": 14.23,
+      "caption_start": "Comment “TEAMS” to get the free $100M Sales Teams Training.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgdBqDOz1g2/"
+    },
+    {
+      "account": "hormozi",
+      "followers": 5328114,
+      "format": "carousel",
+      "age_days": 3.4,
+      "likes": 16987,
+      "comments": 995,
+      "views": null,
+      "score": 11.06,
+      "caption_start": "Comment “MAP” to get a free personalized Scaling Roadmap.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgaxTrGkzAb/"
+    },
+    {
+      "account": "hormozi",
+      "followers": 5328114,
+      "format": "reel",
+      "age_days": 2.3,
+      "likes": 18907,
+      "comments": 285,
+      "views": 706009,
+      "score": 10.95,
+      "caption_start": "Comment “MAP” to get your free personalized Scaling Roadmap.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgdpvhGoc-g/"
+    },
+    {
+      "account": "ryanholiday",
+      "followers": 1327102,
+      "format": "carousel",
+      "age_days": 4.7,
+      "likes": 3547,
+      "comments": 89,
+      "views": null,
+      "score": 10.57,
+      "caption_start": "Every Black Friday and Cyber Monday since 2020, dailystoic has teamed up with feedingamerica . Together with readers like you, we’ve raised ",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgXgZijlhnC/"
+    },
+    {
+      "account": "ryanholiday",
+      "followers": 1327102,
+      "format": "reel",
+      "age_days": 5.6,
+      "likes": 3345,
+      "comments": 52,
+      "views": 168844,
+      "score": 9.7,
+      "caption_start": "Books for entrepreneurs.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgVGlkZvyYR/"
+    },
+    {
+      "account": "entrepreneur",
+      "followers": 4636847,
+      "format": "carousel",
+      "age_days": 4.6,
+      "likes": 5221,
+      "comments": 59,
+      "views": null,
+      "score": 9.07,
+      "caption_start": "He sold cat prints on Etsy. Now he writes bestsellers in his underwear while snacking on Twizzlers.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgXqtWalATa/"
+    },
+    {
+      "account": "ryanholiday",
+      "followers": 1327102,
+      "format": "reel",
+      "age_days": 3.3,
+      "likes": 2843,
+      "comments": 39,
+      "views": 206294,
+      "score": 8.2,
+      "caption_start": "How manipulators find your weak spots ",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgbIVnTsFEp/"
+    },
+    {
+      "account": "entrepreneur",
+      "followers": 4636847,
+      "format": "image",
+      "age_days": 6.6,
+      "likes": 1624,
+      "comments": 825,
+      "views": null,
+      "score": 6.89,
+      "caption_start": "Let us know in the comments ⬇️",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgSi2TulHtd/"
+    },
+    {
+      "account": "codiesanchez",
+      "followers": 3451066,
+      "format": "reel",
+      "age_days": 5.6,
+      "likes": 23081,
+      "comments": 143,
+      "views": 1029235,
+      "score": 5.79,
+      "caption_start": "Can you look at a couple and tell if they're headed for divorce? Turns out the biggest red flag isn't something they do, it's something that",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgU_sJsiOkn/"
+    },
+    {
+      "account": "personalfinanceclub",
+      "followers": 697762,
+      "format": "image",
+      "age_days": 3.2,
+      "likes": 4909,
+      "comments": 120,
+      "views": null,
+      "score": 5.0,
+      "caption_start": "Warren Buffett passed away today at the age of 96. He never wrote a standalone book, but he did write very detailed annual letters to his Be",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgbKuKjo159/"
+    },
+    {
+      "account": "ramit",
+      "followers": 988016,
+      "format": "carousel",
+      "age_days": 4.3,
+      "likes": 1839,
+      "comments": 94,
+      "views": null,
+      "score": 4.51,
+      "caption_start": "Notice how affordable some of these are. No car. Ironing my own clothes. Fruit from the farmer’s market.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgYG1F9mBIg/"
+    },
+    {
+      "account": "millionaire_albania",
+      "followers": 61031,
+      "format": "carousel",
+      "age_days": 3.4,
+      "likes": 2291,
+      "comments": 19,
+      "views": null,
+      "score": 4.38,
+      "caption_start": "🫀",
+      "hashtags": [
+        "albania",
+        "durres",
+        "shqiperia",
+        "tirana"
+      ],
+      "url": "https://www.instagram.com/p/Dga0GAVEa6B/"
+    },
+    {
+      "account": "ramit",
+      "followers": 988016,
+      "format": "reel",
+      "age_days": 1.6,
+      "likes": 1533,
+      "comments": 51,
+      "views": 121453,
+      "score": 3.59,
+      "caption_start": "Same thing with money.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgfS2xuBxdK/"
+    },
+    {
+      "account": "foundr",
+      "followers": 3817519,
+      "format": "image",
+      "age_days": 3.6,
+      "likes": 4134,
+      "comments": 47,
+      "views": null,
+      "score": 3.58,
+      "caption_start": "Effort fills the day, and decisions are what move the business.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgaQGhxiv97/"
+    },
+    {
+      "account": "foundr",
+      "followers": 3817519,
+      "format": "image",
+      "age_days": 2.6,
+      "likes": 4004,
+      "comments": 52,
+      "views": null,
+      "score": 3.48,
+      "caption_start": "The cheapest mentor is a stranger who already wrote it all down.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/Dgc04lKARrJ/"
+    },
+    {
+      "account": "entrepreneur",
+      "followers": 4636847,
+      "format": "carousel",
+      "age_days": 2.3,
+      "likes": 1673,
+      "comments": 131,
+      "views": null,
+      "score": 3.47,
+      "caption_start": "Lauren Mahurin couldn't find a lower-sodium soy sauce alternative that actually tasted good, so she spent about $80,000 of her own money cre",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgdgXu1D9rV/"
+    },
+    {
+      "account": "foundr",
+      "followers": 3817519,
+      "format": "carousel",
+      "age_days": 6.2,
+      "likes": 3614,
+      "comments": 28,
+      "views": null,
+      "score": 3.1,
+      "caption_start": "A mistake costs you once, but the fix is what earns the next order.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgTmabBk6Ik/"
+    },
+    {
+      "account": "thefinancialdiet",
+      "followers": 875626,
+      "format": "reel",
+      "age_days": 1.4,
+      "likes": 4926,
+      "comments": 168,
+      "views": 79752,
+      "score": 2.65,
+      "caption_start": "We’ve turned the holidays into an expensive performance of togetherness rather than an opportunity to actually enjoy one another 😑 ",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/Dgf8I8dyig-/"
+    },
+    {
+      "account": "millionaire_albania",
+      "followers": 61031,
+      "format": "carousel",
+      "age_days": 4.9,
+      "likes": 1364,
+      "comments": 10,
+      "views": null,
+      "score": 2.6,
+      "caption_start": "Mirmengjes dhe me Librin e ardhshem ! ",
+      "hashtags": [
+        "albania",
+        "durres",
+        "shqiperia",
+        "tirana"
+      ],
+      "url": "https://www.instagram.com/p/DgXAi5MEQVS/"
+    },
+    {
+      "account": "millionaire_albania",
+      "followers": 61031,
+      "format": "carousel",
+      "age_days": 5.9,
+      "likes": 1342,
+      "comments": 3,
+      "views": null,
+      "score": 2.52,
+      "caption_start": "Zakonet e tua behen Zakonet e Tyre! 🫀",
+      "hashtags": [
+        "albania",
+        "durres",
+        "shqiperia",
+        "tirana"
+      ],
+      "url": "https://www.instagram.com/p/DgUXYsTpeMW/"
+    },
+    {
+      "account": "codiesanchez",
+      "followers": 3451066,
+      "format": "reel",
+      "age_days": 1.6,
+      "likes": 4299,
+      "comments": 1883,
+      "views": 180329,
+      "score": 2.45,
+      "caption_start": "Ben Affleck spent decades watching film crews pay to fix footage after the shoot. In 2022 he started InterPositive, an AI company built to f",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgfVHHGjD2D/"
+    },
+    {
+      "account": "millionaire_albania",
+      "followers": 61031,
+      "format": "carousel",
+      "age_days": 4.3,
+      "likes": 1280,
+      "comments": 6,
+      "views": null,
+      "score": 2.42,
+      "caption_start": "Ji mirënjohës për atë që ke!",
+      "hashtags": [
+        "albania",
+        "shqiperia",
+        "tirana"
+      ],
+      "url": "https://www.instagram.com/p/DgYaMMMka0X/"
+    },
+    {
+      "account": "ramit",
+      "followers": 988016,
+      "format": "reel",
+      "age_days": 3.4,
+      "likes": 759,
+      "comments": 94,
+      "views": 111887,
+      "score": 2.21,
+      "caption_start": "What happens when you buy your dream house before selling the other two?",
+      "hashtags": [
+        "facetad"
+      ],
+      "url": "https://www.instagram.com/reel/DgaydXcBKH9/"
+    },
+    {
+      "account": "foundr",
+      "followers": 3817519,
+      "format": "image",
+      "age_days": 1.6,
+      "likes": 2440,
+      "comments": 43,
+      "views": null,
+      "score": 2.15,
+      "caption_start": "The business and the founder both leave the starting line changed.",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgfZrVIDFdi/"
+    },
+    {
+      "account": "sahilbloom",
+      "followers": 1038572,
+      "format": "image",
+      "age_days": 1.3,
+      "likes": 11971,
+      "comments": 109,
+      "views": null,
+      "score": 1.95,
+      "caption_start": "Who do you know that just walks with that energy?",
+      "hashtags": [
+        "energy",
+        "growth",
+        "relationships"
+      ],
+      "url": "https://www.instagram.com/p/DggKLp8TUPf/"
+    },
+    {
+      "account": "ramit",
+      "followers": 988016,
+      "format": "reel",
+      "age_days": 2.4,
+      "likes": 553,
+      "comments": 86,
+      "views": 125826,
+      "score": 1.73,
+      "caption_start": "“I made a mistake, and I don’t know how to get out of it.”",
+      "hashtags": [],
+      "url": "https://www.instagram.com/reel/DgdXUyGxp8z/"
+    },
+    {
+      "account": "dailystoic",
+      "followers": 3444646,
+      "format": "carousel",
+      "age_days": 5.6,
+      "likes": 4162,
+      "comments": 23,
+      "views": null,
+      "score": 1.61,
+      "caption_start": "If you enjoyed this...",
+      "hashtags": [],
+      "url": "https://www.instagram.com/p/DgVDBj_ljKV/"
+    }
+  ],
+  "formats": {
+    "reel": {
+      "posts": 224,
+      "median_score": 0.84,
+      "share_of_outliers": 0.43
+    },
+    "carousel": {
+      "posts": 127,
+      "median_score": 1.19,
+      "share_of_outliers": 0.41
+    },
+    "image": {
+      "posts": 128,
+      "median_score": 1.23,
+      "share_of_outliers": 0.16
+    },
+    "video": {
+      "posts": 1,
+      "median_score": 1.43,
+      "share_of_outliers": 0.0
+    }
+  },
+  "hashtags_on_outliers": [
+    {
+      "tag": "albania",
+      "count": 4
+    },
+    {
+      "tag": "shqiperia",
+      "count": 4
+    },
+    {
+      "tag": "tirana",
+      "count": 4
+    },
+    {
+      "tag": "durres",
+      "count": 3
+    },
+    {
+      "tag": "growth",
+      "count": 2
+    },
+    {
+      "tag": "relationships",
+      "count": 2
+    },
+    {
+      "tag": "love",
+      "count": 1
+    },
+    {
+      "tag": "mindset",
+      "count": 1
+    },
+    {
+      "tag": "facetad",
+      "count": 1
+    },
+    {
+      "tag": "energy",
+      "count": 1
+    }
+  ],
+  "own_posts": [
+    {
+      "format": "reel",
+      "posted": "2026-11-25T20:03:51+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Çmimet: paketat e reja të Vodafone nga 19 maji 2026 (paspagesë: 1.200 lekë 6 GB, 1.700 lekë 20 GB, 2.200 lekë 40 GB). On",
+      "url": "https://www.instagram.com/reel/DgLV9UEBqFy/",
+      "reach": 108,
+      "saved": 0,
+      "shares": 1,
+      "views": 155,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-25T17:03:17+0000",
+      "likes": 2,
+      "comments": 0,
+      "caption_start": "Kodi i Punës, neni 130: kur je i sëmurë dhe periudhën s'e mbulojnë sigurimet shoqërore, punëdhënësi paguan të paktën 80%",
+      "url": "https://www.instagram.com/reel/DgLBUk6tuby/",
+      "reach": 185,
+      "saved": 3,
+      "shares": 2,
+      "views": 218,
+      "total_interactions": 9
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-24T20:02:28+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Mesazhi për grupin, gati:",
+      "url": "https://www.instagram.com/reel/DgIxEZkgXG2/",
+      "reach": 32,
+      "saved": 0,
+      "shares": 0,
+      "views": 36,
+      "total_interactions": 0
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-24T17:05:46+0000",
+      "likes": 2,
+      "comments": 0,
+      "caption_start": "Kodi i Punës:",
+      "url": "https://www.instagram.com/reel/DgIcq_PEwd0/",
+      "reach": 26,
+      "saved": 1,
+      "shares": 1,
+      "views": 44,
+      "total_interactions": 4
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-23T20:02:12+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Fjalia, gati për t'u kopjuar:",
+      "url": "https://www.instagram.com/reel/DgGMQL9gFE1/",
+      "reach": 24,
+      "saved": 0,
+      "shares": 0,
+      "views": 32,
+      "total_interactions": 0
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-23T17:04:46+0000",
+      "likes": 1,
+      "comments": 0,
+      "caption_start": "Rroga minimale 2026: 50.000 lekë bruto (nga 1 janari).",
+      "url": "https://www.instagram.com/reel/DgF33h_E-MC/",
+      "reach": 124,
+      "saved": 0,
+      "shares": 0,
+      "views": 166,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-22T20:02:03+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Bankomati më i afërt s'është gjithmonë më i liri.",
+      "url": "https://www.instagram.com/reel/DgDnbpBD84k/",
+      "reach": 115,
+      "saved": 0,
+      "shares": 0,
+      "views": 132,
+      "total_interactions": 0
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-22T17:02:15+0000",
+      "likes": 1,
+      "comments": 0,
+      "caption_start": "Çmimi i energjisë për familjet në 2026 (ERE):",
+      "url": "https://www.instagram.com/reel/DgDS19hnX0H/",
+      "reach": 119,
+      "saved": 0,
+      "shares": 0,
+      "views": 150,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-22T11:01:22+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Dy prompte për ChatGPT ose Claude (versioni falas mjafton):",
+      "url": "https://www.instagram.com/reel/DgCphT0jOxP/",
+      "reach": 119,
+      "saved": 1,
+      "shares": 0,
+      "views": 142,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-21T20:02:02+0000",
+      "likes": 1,
+      "comments": 0,
+      "caption_start": "\"0% interes\" është e vërtetë: disa oferta sot s'kanë as interes, as komision. Kostoja është diku tjetër: kësti del nga r",
+      "url": "https://www.instagram.com/reel/DgBCjWGFBjS/",
+      "reach": 57,
+      "saved": 0,
+      "shares": 0,
+      "views": 69,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-21T17:02:25+0000",
+      "likes": 2,
+      "comments": 0,
+      "caption_start": "Gjej përqindjen tënde: qiraja ÷ të ardhurat e shtëpisë në dorë.",
+      "url": "https://www.instagram.com/reel/DgAuCH1lNO-/",
+      "reach": 114,
+      "saved": 0,
+      "shares": 1,
+      "views": 129,
+      "total_interactions": 3
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-20T20:03:11+0000",
+      "likes": 1,
+      "comments": 0,
+      "caption_start": "Bën një punë të dytë me kontratë? Dy gjëra që duhet t'i dish:",
+      "url": "https://www.instagram.com/reel/Df-d6MfCJVA/",
+      "reach": 150,
+      "saved": 2,
+      "shares": 1,
+      "views": 190,
+      "total_interactions": 4
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-20T17:03:50+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Kredia nuk matet me këstin. Matet me totalin që kthen.",
+      "url": "https://www.instagram.com/reel/Df-JcveCHsw/",
+      "reach": 18,
+      "saved": 0,
+      "shares": 0,
+      "views": 23,
+      "total_interactions": 0
+    },
+    {
+      "format": "image",
+      "posted": "2026-11-20T14:01:36+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Ata s'e thoshin kurrë fjalën \"u lodha\".",
+      "url": "https://www.instagram.com/p/Df90owbkTa8/",
+      "reach": 17,
+      "saved": 0,
+      "shares": 0,
+      "views": 37,
+      "total_interactions": 0
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-20T11:02:56+0000",
+      "likes": 1,
+      "comments": 0,
+      "caption_start": "Në dhjetor vijnë emigrantët, dhe albumet e fëmijërisë janë te shtëpia e prindërve.",
+      "url": "https://www.instagram.com/reel/Df9gG1GiuKh/",
+      "reach": 18,
+      "saved": 0,
+      "shares": 0,
+      "views": 24,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-19T20:03:17+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Black Friday është më 27 nëntor. Përgatitja bëhet sot.",
+      "url": "https://www.instagram.com/reel/Df75JcrERzf/",
+      "reach": 17,
+      "saved": 0,
+      "shares": 0,
+      "views": 23,
+      "total_interactions": 0
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-19T17:04:42+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Kur të thonë një rrogë, pyet: bruto apo neto?",
+      "url": "https://www.instagram.com/reel/Df7kqfIiZbS/",
+      "reach": 16,
+      "saved": 0,
+      "shares": 0,
+      "views": 20,
+      "total_interactions": 0
+    },
+    {
+      "format": "image",
+      "posted": "2026-11-19T14:02:05+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Sipas INSTAT (tremujori i parë 2026), paga mesatare bruto është 90.119 lekë, por me çmimet e vitit 2020 blen sa 73.822. ",
+      "url": "https://www.instagram.com/p/Df7P2yDlvdh/",
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
+      "views": 21,
+      "total_interactions": 0
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-19T11:01:42+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Para se të kërkosh një punë të dytë, shiko ballkonin.",
+      "url": "https://www.instagram.com/reel/Df67LeMmWwe/",
+      "reach": 35,
+      "saved": 1,
+      "shares": 0,
+      "views": 45,
+      "total_interactions": 1
+    },
+    {
+      "format": "reel",
+      "posted": "2026-11-18T20:03:36+0000",
+      "likes": 0,
+      "comments": 0,
+      "caption_start": "Jack Fleming e nisi kositjen e oborreve 13 vjeç. Punën e parë e çmoi 30 dollarë, se mendoi që do t'i merrte 45 minuta. I",
+      "url": "https://www.instagram.com/reel/Df5UWUEiL1f/",
+      "reach": 10,
+      "saved": 1,
+      "shares": 0,
+      "views": 18,
+      "total_interactions": 1
+    }
+  ],
+  "watchlist": [
+    {
+      "username": "hormozi",
+      "followers": 5328114
+    },
+    {
+      "username": "sahilbloom",
+      "followers": 1038572
+    },
+    {
+      "username": "noahkagan",
+      "followers": 249279
+    },
+    {
+      "username": "foundr",
+      "followers": 3817519
+    },
+    {
+      "username": "entrepreneur",
+      "followers": 4636847
+    },
+    {
+      "username": "garyvee",
+      "followers": 12466902
+    },
+    {
+      "username": "personalfinanceclub",
+      "followers": 697762
+    },
+    {
+      "username": "humphreytalks",
+      "followers": 906813
+    },
+    {
+      "username": "yourrichbff",
+      "error": "Invalid user id"
+    },
+    {
+      "username": "ramit",
+      "followers": 988016
+    },
+    {
+      "username": "thefinancialdiet",
+      "followers": 875626
+    },
+    {
+      "username": "codiesanchez",
+      "followers": 3451066
+    },
+    {
+      "username": "jamesclear",
+      "followers": 1872662
+    },
+    {
+      "username": "dailystoic",
+      "followers": 3444646
+    },
+    {
+      "username": "ryanholiday",
+      "followers": 1327102
+    },
+    {
+      "username": "thegoodquote",
+      "followers": 22422022
+    },
+    {
+      "username": "millionaire_albania",
+      "followers": 61031
+    }
+  ]
+}
