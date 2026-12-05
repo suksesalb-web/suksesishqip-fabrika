@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-05",
+  "posts": [
+    {
+      "id": "p1",
+      "style": "tweet",
+      "time": "12:00",
+      "photo_query": "smartphone banking app and coffee cup on table",
+      "note": "Side hustle tweet (Sat): pjesa që askush s'e thotë, si vijnë paratë në Shqipëri. Burimi: faqja e tarifave të PayPal Shqipëri (29 nëntor 2026): tërheqja në bankë 536 lekë, në kartë 552 lekë; këmbimi i monedhës 3–4%. Fiverr → Payoneer: transfertë në monedhë lokale 3 $, minimumi 20 $. Wise: banorët e Shqipërisë s'mund të mbajnë llogari Wise. Lëvizja: tërhiq rrallë, shuma më të mëdha. Shikuesi merr: si të mos humbasë tarifa pas çdo pune. Dërgohet: shokut që sapo mori pagesën e parë online.",
+      "source_item": "https://www.paypal.com/al/webapps/mpp/paypal-fees",
+      "sources": [
+        "https://www.paypal.com/al/digital-wallet/paypal-consumer-fees",
+        "https://help.fiverr.com/hc/en-us/articles/14257019400465-Setting-up-Payoneer-as-a-payout-method",
+        "https://wise.com/help/articles/2813542/where-do-i-need-to-live-to-hold-money-with-wise"
+      ],
+      "slides": [
+        {
+          "text": "Di anglisht dhe more dollarët e parë nga Fiverr apo Upwork?\n\nTe PayPal në Shqipëri, çdo tërheqje në bankë kushton 536 lekë, dhe këmbimi i monedhës 3–4%.\n\nMos tërhiq pas çdo pune: mblidhi dhe tërhiqi një herë në muaj."
+        }
+      ],
+      "caption": "Kontrolluar më 5 dhjetor 2026 në faqen e tarifave të PayPal për Shqipërinë: tërheqja në llogari bankare 536 lekë, në kartë 552 lekë; këmbimi i monedhës 3% ose 4%, sipas rastit. Nga Fiverr te Payoneer: transferta në bankë lokale 3 dollarë, minimumi 20 dollarë. Wise s'lejon llogari për banorët e Shqipërisë.\n\nZgjidh rrugën e parave para porosisë së parë.\n\nDërgoja shokut që punon në internet për klientë të huaj.\n\n#suksesishqip #sidehustle #paypal #fiverr"
+    },
+    {
+      "id": "p2",
+      "style": "tweet",
+      "time": "15:00",
+      "photo_query": "empty desk with two stacks of folders in office",
+      "note": "Situatë pune me numër shqiptar: kolegët që ikin jashtë dhe puna që mbetet. Burimi: studim i OKB-së për aftësitë (2.185 firma), sipas Koha Jonë (13 nëntor 2026): 10.551 punonjës dhanë dorëheqje brenda 12 muajve për të emigruar; 95% e firmave që kërkuan të punësonin kishin vështirësi. Shikuesi merr: pyetjen me shkrim para se të marrë punën e dytë mbi supe. Dërgohet: kolegut që po bën punën e dy vetëve.",
+      "source_item": "https://kohajone.com/aktualitet/alarmi-i-okb-se-bizneset-shqiptare-ne-krize-per-punonjes-mbi-10-mije-largohen-cdo-vit-drejt-emigracionit/",
+      "sources": [
+        "https://kohajone.com/aktualitet/alarmi-i-okb-se-bizneset-shqiptare-ne-krize-per-punonjes-mbi-10-mije-largohen-cdo-vit-drejt-emigracionit/",
+        "https://fjala.al/raporti-i-okb-95-e-bizneseve-kane-pune-por-jo-punonjes-ne-nje-vit-nga-shqiperia-ikin-mbi-10-000-punonjes-ne-emigrim/"
+      ],
+      "slides": [
+        {
+          "text": "Kolegu iku në Gjermani dhe tani bën punën e dy vetëve?\n\nSipas një studimi të OKB-së, 10.551 punonjës ikën nga firmat shqiptare brenda një viti për të emigruar.\n\nPyet me shkrim: \"Kush e merr punën e tij, dhe a ndryshon paga ime?\""
+        }
+      ],
+      "caption": "Studimi i OKB-së për aftësitë në 2.185 firma shqiptare (Koha Jonë, 13 nëntor 2026): 10.551 punonjës dhanë dorëheqje brenda 12 muajve për të emigruar; gati 95% e firmave që provuan të punësonin patën vështirësi dhe gjysma thonë se u mungojnë punonjës.\n\nKur firma e ka të vështirë të gjejë njerëz, pyetja jote ka më shumë peshë.\n\nDërgoja kolegut që po mbulon edhe vendin bosh.\n\n#suksesishqip #puna #emigracioni #rroga"
+    },
+    {
+      "id": "p3",
+      "style": "reel",
+      "engine": "hype",
+      "time": "18:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Zëvendësimi i ditës (rregulli i 28 nëntorit: postim i pabotuar brenda 14 ditëve, forma e provuar rroga + një e drejtë). Marrë nga 30 nëntori (s'u botua: render/Buffer). Rroga + një e drejtë (forma e 3 Reel-eve më të mëdha). Kodi i Punës neni 145, konfirmuar në dy botime + Deloitte/remote.com: kur të largon punëdhënësi pas të paktën 3 vjetësh, të takon të paktën paga e 15 ditëve për çdo vit të plotë, e llogaritur mbi pagën e fundit; humbet vetëm kur të pushojnë me efekt të menjëhershëm për shkaqe të arsyeshme. Llogaritje jona: 70.000 / 2 = 35.000 × 6 = 210.000 bruto. Shikuesi merr: formulën (vite × gjysma e rrogës). Dërgohet: kolegut me shumë vite në të njëjtën firmë.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf",
+        "https://remote.com/country-explorer/albania/employment-termination",
+        "https://www.deloitte.com/global/en/services/legal/analysis/international-employment-law-guide/international-employment-law-guide-albania.html"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "6 vjet në të njëjtën firmë",
+          "big": "70.000 lekë",
+          "sub": "nëse të largojnë: të paktën 210.000",
+          "figure": "money",
+          "stamp": "NENI 145",
+          "at": "largojnë",
+          "text": "Rroga 70.000 lekë dhe 6 vjet në firmë: nëse të largojnë, të takojnë 210.000!",
+          "say": "Rroga shtatëdhjetë mijë lekë dhe gjashtë vjet në firmë: nëse të largojnë, të takojnë dyqind e dhjetë mijë!"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 145:",
+          "reply": "15 ditë pagë për çdo vit",
+          "at": "15",
+          "text": "Kodi i Punës, neni 145: pas 3 vjetësh, 15 ditë pagë për çdo vit.",
+          "say": "Kodi i Punës, neni njëqind e dyzet e pesë: pas tre vjetësh, pesëmbëdhjetë ditë pagë për çdo vit."
+        },
+        {
+          "type": "count",
+          "kicker": "Me rrogë 70.000",
+          "value": 35000,
+          "suffix": " lekë",
+          "label": "për çdo vit të plotë",
+          "at": "35.000",
+          "text": "Me 70.000 lekë, janë rreth 35.000 për çdo vit.",
+          "say": "Me shtatëdhjetë mijë lekë, janë rreth tridhjetë e pesë mijë për çdo vit."
+        },
+        {
+          "type": "icons",
+          "kicker": "6 vjet",
+          "title": "6 × 35.000",
+          "icon": "coin",
+          "n": 6,
+          "label": "= të paktën 210.000 lekë",
+          "at": "gjashtë",
+          "text": "Gjashtë vjet bëjnë të paktën 210.000.",
+          "say": "Gjashtë vjet bëjnë të paktën dyqind e dhjetë mijë."
+        },
+        {
+          "type": "checks",
+          "rows": [
+            {
+              "label": "Të largon firma",
+              "ok": true
+            },
+            {
+              "label": "Mbi 3 vjet punë",
+              "ok": true
+            },
+            {
+              "label": "Pushim në çast me shkak",
+              "ok": false
+            }
+          ],
+          "at": "vlen",
+          "text": "Vlen kur të largon firma, jo kur të pushon në çast për shkak të arsyeshëm."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Numëro vitet",
+          "at": "numëro",
+          "figure": "clock",
+          "text": "Sot numëro vitet dhe shumëzoji me gjysmën e rrogës!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 145: kur punëdhënësi e zgjidh kontratën dhe ke punuar aty të paktën 3 vjet, të takon një shpërblim për vjetërsi: të paktën paga e 15 ditëve për çdo vit pune të plotë, e llogaritur mbi pagën e fundit. E humb vetëm nëse të pushojnë me efekt të menjëhershëm për shkaqe të arsyeshme.\n\nShembulli me 70.000 lekë bruto dhe 6 vjet është llogaritja jonë: 6 × 35.000 = 210.000 lekë, minimumi.\n\nRuaje dhe dërgoja kolegut që ka më shumë vite se shefi në atë firmë.\n\n#suksesishqip #ligji #rroga #puna"
+    },
+    {
+      "id": "p4",
+      "style": "reel",
+      "engine": "hype",
+      "time": "21:00",
+      "voice": "gemini:Riko",
+      "music": "mood:cinematic",
+      "note": "Situatë pune: puna edhe të dielën. Kodi i Punës neni 85, konfirmuar në dy botime: pushimi javor të paktën 36 orë, prej tyre 24 pa ndërprerje, përfshin të dielën (85(3): pushimi javor s'paguhet). Neni 83: java normale deri 40 orë; neni 90(2): s'mund të kërkohen orë shtesë kur ke bërë 48 orë në javë (neni 90 përmendur më 24 nëntor vetëm për 200 orë/vit). Shikuesi merr: çfarë të shënojë sot. Dërgohet: kolegut që s'ka pasur një të diel të lirë prej muajsh.",
+      "source_item": "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+      "sources": [
+        "https://idp.al/wp-content/uploads/2025/04/Kodi-i-punes-LIGJ-2024.pdf",
+        "https://imt.tirana.al/wp-content/uploads/2022/02/KODI-I-PUNES.pdf"
+      ],
+      "beats": [
+        {
+          "type": "hook",
+          "kicker": "6 ditë në javë?",
+          "big": "36 orë",
+          "sub": "pushimi javor, me të dielën",
+          "figure": "house",
+          "at": "dielën",
+          "text": "Punon 6 ditë dhe shefi të thërret edhe të dielën?",
+          "say": "Punon gjashtë ditë dhe shefi të thërret edhe të dielën?"
+        },
+        {
+          "type": "chat",
+          "kicker": "Kodi i Punës, neni 85:",
+          "reply": "36 orë, me të dielën",
+          "at": "36",
+          "text": "Kodi i Punës, neni 85: pushimi javor është të paktën 36 orë dhe përfshin të dielën.",
+          "say": "Kodi i Punës, neni tetëdhjetë e pesë: pushimi javor është të paktën tridhjetë e gjashtë orë dhe përfshin të dielën."
+        },
+        {
+          "type": "count",
+          "kicker": "Prej tyre",
+          "value": 24,
+          "suffix": " orë",
+          "label": "pa ndërprerje",
+          "at": "24",
+          "text": "Prej tyre, 24 orë duhet të jenë pa ndërprerje.",
+          "say": "Prej tyre, njëzet e katër orë duhet të jenë pa ndërprerje."
+        },
+        {
+          "type": "bars",
+          "kicker": "Java e punës",
+          "left": {
+            "label": "40 orë",
+            "sub": "java normale"
+          },
+          "right": {
+            "label": "48 orë",
+            "sub": "kufiri me orët shtesë"
+          },
+          "at": "48",
+          "text": "Java normale është 40 orë, dhe orët shtesë ndalen te 48.",
+          "say": "Java normale është dyzet orë, dhe orët shtesë ndalen te dyzet e tetë."
+        },
+        {
+          "type": "list",
+          "title": "Çfarë bën:",
+          "items": [
+            "Shëno orët",
+            "Shëno të dielat",
+            "Kërko me shkrim"
+          ],
+          "text": "Shëno orët e javës, shëno të dielat që punove, kërko me shkrim pushimin."
+        },
+        {
+          "type": "text",
+          "title": "Sot:",
+          "highlight": "Numëro të dielat",
+          "at": "numëro",
+          "figure": "clock",
+          "text": "Sot numëro sa të diela ke punuar këtë muaj!"
+        }
+      ],
+      "caption": "Kodi i Punës, neni 85: pushimi javor është të paktën 36 orë, prej të cilave 24 orë pa ndërprerje, dhe përfshin të dielën. Neni 83: java normale e punës është jo më shumë se 40 orë. Neni 90: orë shtesë s'mund të kërkohen kur ke bërë 48 orë pune në javë.\n\nPuna ditën e pushimit paguhet më shumë: shiko kontratën dhe fletëpagesën.\n\nDërgoja kolegut që s'ka pasur një të diel të lirë prej muajsh.\n\n#suksesishqip #ligji #pushimi #puna"
+    }
+  ]
+}
